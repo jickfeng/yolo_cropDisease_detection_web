@@ -1,0 +1,4202 @@
+[
+    {
+        "idx": 0,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(75).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，沿叶脉方向延伸。病斑的边缘呈现出淡褐色的褪绿圈，显示出明显的坏死特征。整体形态与沿叶脉扩展的坏死条纹相符。"
+    },
+    {
+        "idx": 1,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(145).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上有沿叶脉扩展的褐色坏死条纹，周围伴有淡褐色的褪绿圈，病斑上还覆盖着密集的灰黑色霉层。"
+    },
+    {
+        "idx": 2,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(154).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，部分病斑已经连接成较大的不规则形枯斑，这些病斑沿叶脉扩展，并且周围有淡褐色的褪绿圈。"
+    },
+    {
+        "idx": 3,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(57).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现了灰褐色的长梭形病斑，沿叶脉方向延伸。病斑边缘较为清晰，与周围健康的绿色叶片形成明显对比。"
+    },
+    {
+        "idx": 4,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(111).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上呈现出沿叶脉扩展的褐色坏死条纹，条纹周围有明显的黄色褪绿圈，部分区域的叶片边缘出现枯焦的迹象。这些特征表明叶片正经历较严重的病害侵袭。"
+    },
+    {
+        "idx": 5,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(192).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上有明显的灰褐色长梭形病斑，这些病斑沿叶脉扩展，并在叶片上形成不规则形状。病斑的边缘呈现淡褐色，部分区域的叶片呈现出褪绿现象。"
+    },
+    {
+        "idx": 6,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(60).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现沿叶脉扩展的褐色坏死条纹，并伴有黄色褪绿圈，病害特征明显。"
+    },
+    {
+        "idx": 7,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(24).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，这些病斑沿叶片纵向分布。部分病斑的边缘呈现出淡褐色的褪绿圈，显示出明显的病害扩展特征。病斑的颜色和形状与叶片的自然绿色形成鲜明对比。"
+    },
+    {
+        "idx": 8,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(117).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，并沿叶脉扩展，呈现出明显的褐色坏死条纹，周围伴有淡褐色的褪绿圈。这些病斑相互连接，形成大型不规则形枯斑。"
+    },
+    {
+        "idx": 9,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(31).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现了灰褐色的长梭形病斑，这些病斑沿着叶脉扩展，并伴有褐色坏死条纹。病斑周围有明显的黄色褪绿圈，显示出病害的扩散迹象。整体来看，叶片的边缘部分已经开始出现枯焦的迹象，表明病害较为严重。"
+    },
+    {
+        "idx": 10,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(142).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现了灰褐色的长梭形病斑，这些病斑沿叶脉扩展，并且周围有淡褐色的褪绿圈。显示出较明显的病害特征。"
+    },
+    {
+        "idx": 11,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(53).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现了沿叶脉扩展的褐色坏死条纹，条纹周围有淡褐色的褪绿圈。这种病斑呈长条形，与叶片的自然纹理一致，显示出明显的坏死特征。"
+    },
+    {
+        "idx": 12,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(102).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上有灰褐色的长梭形病斑，沿叶脉方向延伸。病斑的边缘较为模糊，并且没有明显的褪绿圈或霉层特征。整体病斑呈现出较为干燥的质感。"
+    },
+    {
+        "idx": 13,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(6).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上有一条较大的灰褐色的长梭形病斑，沿叶脉方向延伸，中间有破洞。病斑上没有明显的霉层。"
+    },
+    {
+        "idx": 14,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(83).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上有灰褐色的长梭形病斑，沿叶脉延伸。病斑边缘模糊，周围有淡褐色的褪绿圈，部分区域的叶片颜色较浅，显示出坏死的迹象。病斑的形态与叶脉走向一致，未见明显霉层覆盖。"
+    },
+    {
+        "idx": 15,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(118).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，沿叶脉扩展，并伴有淡褐色的褪绿圈。病斑呈不规则形状，部分区域颜色较深。"
+    },
+    {
+        "idx": 16,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(218).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，这些病斑沿叶片长度分布，呈现出明显的梭形特征。病斑的颜色与周围健康的绿色叶片形成鲜明对比，边缘略显模糊，没有明显的霉层或褪绿圈。"
+    },
+    {
+        "idx": 17,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(126).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，并沿叶脉扩展，形成褐色坏死条纹。病斑周围有淡褐色的褪绿圈，部分区域的叶片已开始枯焦。"
+    },
+    {
+        "idx": 18,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(84).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，部分病斑沿叶脉扩展，呈现出褐色坏死条纹，并伴有淡褐色的褪绿圈。病斑的分布不规则，严重程度较高。"
+    },
+    {
+        "idx": 19,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(149).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，沿叶脉方向延伸。病斑的边缘较为清晰，没有明显的褪绿圈或霉层附着。病斑的颜色与叶片的绿色形成对比，显示出明显的坏死特征。"
+    },
+    {
+        "idx": 20,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(176).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现了沿叶脉扩展的褐色坏死条纹，条纹上有密生的灰黑色霉层。条纹周围呈现淡褐色的褪绿圈，整体呈现出明显的病害特征。"
+    },
+    {
+        "idx": 21,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(49).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现了灰褐色的长梭形病斑，并且这些病斑已经连接成大型不规则形枯斑。部分叶片呈现出枯焦的迹象，沿叶脉有褐色坏死条纹，周围伴有淡褐色的褪绿圈。"
+    },
+    {
+        "idx": 22,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(88).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上有灰褐色的长梭形病斑，这些病斑沿叶脉扩展，并且部分区域有黄色褪绿圈，形成明显的坏死条纹。病斑之间有连接，形成较大的不规则形枯斑。"
+    },
+    {
+        "idx": 23,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(47).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现了沿叶脉扩展的褐色坏死条纹，并伴有黄色褪绿圈。这些条纹呈现出长条形的病斑，颜色为灰褐色或黄褐色，部分区域的病斑相互连接，形成不规则的枯斑。病斑的边缘较为明显，与健康组织区分明显。"
+    },
+    {
+        "idx": 24,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(208).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上可见灰褐色的长梭形病斑，部分病斑沿叶脉扩展形成褐色坏死条纹，并且周围有淡褐色的褪绿圈。病斑的形态和颜色特征明显，呈现出较为典型的病害症状。"
+    },
+    {
+        "idx": 25,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(177).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现褐色坏死条纹，沿叶脉扩展，并伴有密生的灰黑色霉层。这些条纹周围有明显的褪绿现象，呈现出淡褐色的环状区域。"
+    },
+    {
+        "idx": 26,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(167).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，沿叶脉方向延伸。病斑周围没有明显的褪绿圈或霉层。整体叶片状况未见枯焦，病斑形态较为单一。"
+    },
+    {
+        "idx": 27,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(43).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上有灰褐色的长梭形病斑，沿叶脉方向分布。病斑周围的叶片组织颜色较浅，呈现出淡褐色的褪绿现象。这些特征与典型的病害症状相符，且病斑边缘较为清晰。"
+    },
+    {
+        "idx": 28,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(160).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，并沿叶脉扩展，形成褐色坏死条纹。病斑周围有淡褐色的褪绿圈，显示出明显的病害特征。"
+    },
+    {
+        "idx": 29,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(69).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上有灰褐色的长梭形病斑，沿叶脉方向分布，病斑周围有轻微的褪绿现象。"
+    },
+    {
+        "idx": 30,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(45).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现沿叶脉扩展的褐色坏死条纹，并伴有淡褐色的褪绿圈。这些病斑呈现出不规则形状，部分区域的病斑相互连接，形成较大的枯斑。叶片整体呈现出明显的病害特征。"
+    },
+    {
+        "idx": 31,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(2).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，沿叶脉方向扩展。病斑周围有淡褐色的褪绿圈，显示出明显的坏死特征。病斑的颜色和形态与沿叶脉扩展的坏死条纹相符。"
+    },
+    {
+        "idx": 32,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(72).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，病斑沿叶脉扩展，边缘有淡褐色的褪绿圈。病斑之间有连接的趋势，部分区域呈现出枯焦的迹象。"
+    },
+    {
+        "idx": 33,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(56).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现了灰褐色的长梭形病斑，沿叶脉方向延伸。病斑的边缘呈现出淡褐色的褪绿圈，与周围的健康组织形成明显对比。病斑表面平滑，没有明显的霉层覆盖。整体上，叶片的病害特征与沿叶脉扩展的坏死条纹相符，且有褪绿现象。"
+    },
+    {
+        "idx": 34,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(28).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现了灰褐色的长梭形病斑，病斑沿叶脉扩展，部分区域呈现出连接成大型不规则形枯斑的趋势。叶片边缘有明显的褐色坏死条纹，周围可见淡褐色的褪绿圈。整体病害特征显示出较为严重的枯焦状况。"
+    },
+    {
+        "idx": 35,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(212).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现了沿叶脉扩展的褐色坏死条纹，周围伴有淡褐色的褪绿圈。这些条纹呈现出明显的坏死特征，影响了叶片的健康状况。"
+    },
+    {
+        "idx": 36,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(73).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现了沿叶脉扩展的褐色坏死条纹，条纹周围有淡褐色的褪绿圈。这些特征与叶片病害的典型症状相符，显示出明显的病变区域。"
+    },
+    {
+        "idx": 37,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(39).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上有灰褐色的长梭形病斑，这些病斑沿叶脉方向分布。病斑周围的叶片颜色略显褪绿，形成明显的对比。"
+    },
+    {
+        "idx": 38,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(121).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上有灰褐色的长梭形病斑，形状较为细长，边缘模糊，与叶片的绿色部分有一定对比。病斑周围没有明显的褪绿圈或霉层。"
+    },
+    {
+        "idx": 39,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(204).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上有明显的灰褐色长梭形病斑，边缘略带褐色，病斑表面较为光滑。病斑沿叶片方向延伸，形状规则，未见明显霉层或其他颜色圈。"
+    },
+    {
+        "idx": 40,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(25).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，这些病斑沿叶脉扩展，形成褐色坏死条纹，并伴有淡褐色的褪绿圈。病斑的形态和颜色特征显示出明显的病害迹象。"
+    },
+    {
+        "idx": 41,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(135).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现了沿叶脉扩展的褐色坏死条纹，并伴有淡褐色的褪绿圈。这些病斑呈长条形，且颜色与周围的绿色叶片形成对比，显示出明显的病害特征。"
+    },
+    {
+        "idx": 42,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(10).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上有明显的灰褐色长梭形病斑，沿叶脉扩展，并伴有褐色坏死条纹。病斑周围有淡褐色的褪绿圈，整体呈现出明显的病害特征。"
+    },
+    {
+        "idx": 43,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(164).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，这些病斑沿叶脉方向发展，并在部分区域连接成较大的不规则形枯斑。病斑周围有轻微的褪绿现象，整体呈现出明显的病害特征。"
+    },
+    {
+        "idx": 44,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(48).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，部分区域病斑相连形成不规则形枯斑。沿叶脉可见褐色坏死条纹，周围有淡褐色的褪绿圈。病斑的边缘较为明显，部分叶片有轻微的枯焦现象。"
+    },
+    {
+        "idx": 45,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(227).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，沿叶脉扩展。病斑周围有淡褐色的褪绿圈，病害特征明显。"
+    },
+    {
+        "idx": 46,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(152).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，这些病斑沿叶脉方向扩展，并且部分区域的病斑相互连接形成较大的不规则形枯斑。病斑周围有淡褐色的褪绿圈，整体呈现出明显的坏死特征。"
+    },
+    {
+        "idx": 47,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(23).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，这些病斑沿叶脉分布，边缘呈现出褪绿的黄色圈。病斑的形态和颜色特征与沿叶脉扩展的褐色坏死条纹相符。"
+    },
+    {
+        "idx": 48,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(157).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现了灰褐色的长梭形病斑，并且这些病斑相互连接，形成大型不规则形枯斑。病斑周围可以观察到淡褐色的褪绿圈，显示出沿叶脉扩展的褐色坏死条纹。整体上，叶片的病害特征明显，表明病情较为严重。"
+    },
+    {
+        "idx": 49,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(193).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现了沿叶脉扩展的褐色坏死条纹，并且周围有淡褐色的褪绿圈，这些条纹呈现出不规则的形态，部分区域的病斑连接成较大的枯斑。整体病害特征显示出叶片的健康状况受到了明显的影响。"
+    },
+    {
+        "idx": 50,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(206).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现了灰褐色的长梭形病斑，部分病斑连接形成了较大的不规则形枯斑。这些病斑沿叶脉扩展，并伴有褐色坏死条纹。病斑周围有淡褐色的褪绿圈，整体表现出明显的病害特征。"
+    },
+    {
+        "idx": 51,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(42).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上可以看到灰褐色的长梭形病斑，病斑沿叶脉方向扩展。病斑周围有淡褐色的褪绿圈，整体特征与沿叶脉扩展的褐色坏死条纹相符。病斑表面没有明显的霉层。"
+    },
+    {
+        "idx": 52,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(4).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，病斑边缘较为模糊。病斑沿着叶片的方向延伸，周围有轻微的褪绿现象。整体呈现出明显的病害特征。"
+    },
+    {
+        "idx": 53,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(116).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，部分区域的病斑沿叶脉扩展，并伴有淡褐色的褪绿圈。病斑形态主要集中且未见大面积连接成不规则形枯斑。"
+    },
+    {
+        "idx": 54,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(79).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上有明显的灰褐色长梭形病斑，病斑沿叶脉方向扩展。部分区域的病斑连接成较大的不规则形枯斑，周围可见淡褐色的褪绿圈。这些特征表明叶片受到了严重的病害侵袭。"
+    },
+    {
+        "idx": 55,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(27).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，并且多个病斑连接形成大型不规则形枯斑。叶片边缘有明显的枯焦现象，表明病害较为严重。"
+    },
+    {
+        "idx": 56,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(215).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，这些病斑沿叶脉延伸，并且部分区域呈现出褐色坏死条纹。病斑周围有淡褐色的褪绿圈，显示出明显的病害特征。"
+    },
+    {
+        "idx": 57,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(207).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现了灰褐色的长梭形病斑，这些病斑沿叶脉分布。病斑的边缘较为清晰，且在某些区域可以看到病斑连接成较大的不规则形枯斑。整体颜色呈现灰褐色，与周围健康的绿色叶片形成明显对比。"
+    },
+    {
+        "idx": 58,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(158).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上可见灰褐色的长梭形病斑，并且沿着叶脉扩展，形成褐色坏死条纹。病斑周围出现淡褐色褪绿圈，部分叶片显示出枯焦的迹象。"
+    },
+    {
+        "idx": 59,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(41).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上有灰褐色的长梭形病斑，沿着叶脉分布。病斑呈不规则形状，部分区域有融合趋势，边缘略显模糊。没有明显的霉层或褪绿圈。"
+    },
+    {
+        "idx": 60,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(1).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上有灰褐色的长梭形病斑，病斑沿叶脉扩展，边缘呈现淡褐色褪绿圈。"
+    },
+    {
+        "idx": 61,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(147).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，沿着叶脉扩展。这些病斑的周围有淡褐色的褪绿圈，显示出明显的坏死条纹特征。病斑的形态与沿叶脉分布的特征相符。"
+    },
+    {
+        "idx": 62,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(199).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上有一个灰褐色的长梭形病斑，沿着叶脉方向延伸。病斑的边缘较为清晰，与周围健康的绿色叶片形成明显对比。病斑表面光滑，没有明显的霉层或其他附着物。"
+    },
+    {
+        "idx": 63,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(77).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，部分病斑沿叶脉扩展形成褐色坏死条纹，周围有淡褐色的褪绿圈。病斑之间有连接趋势，形成不规则形的枯斑，叶片尖端有枯焦的迹象。"
+    },
+    {
+        "idx": 64,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(219).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上有灰褐色的长梭形病斑，这些病斑沿叶脉扩展，形成褐色坏死条纹。病斑周围有淡褐色的褪绿圈，部分区域呈现出不规则形状的枯斑。"
+    },
+    {
+        "idx": 65,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(74).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上有明显的灰褐色长梭形病斑，沿叶脉扩展。病斑区域的颜色较深，边缘有黄色或淡褐色的褪绿圈，呈现出坏死条纹的特征。没有明显的霉层或紫红色病斑。"
+    },
+    {
+        "idx": 66,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(32).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现了灰褐色的长梭形病斑，这些病斑沿着叶脉分布。病斑的边缘呈现出淡褐色的褪绿圈，显示出明显的坏死特征。整体来看，叶片表面有明显的病变区域，但未见严重的枯焦现象或霉层覆盖。"
+    },
+    {
+        "idx": 67,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(92).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现沿叶脉扩展的褐色坏死条纹，周围有明显的黄色褪绿圈。病斑边缘清晰，颜色对比鲜明，部分区域显示出叶片枯焦的迹象。"
+    },
+    {
+        "idx": 68,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(112).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现沿叶脉扩展的褐色坏死条纹，周围有淡褐色褪绿圈。这些条纹的颜色和形态与病害的描述相符，显示出明显的坏死特征。"
+    },
+    {
+        "idx": 69,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(7).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上有灰褐色的长梭形病斑，周围呈现淡褐色的褪绿圈。病斑沿叶脉方向扩展，形成明显的坏死条纹。没有明显的霉层覆盖。"
+    },
+    {
+        "idx": 70,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(139).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上有明显的灰褐色长梭形病斑，沿叶脉分布。病斑呈现出沿叶脉扩展的特征，部分区域有淡褐色的褪绿圈。病斑的形态和颜色特征与描述中的灰褐色或黄褐色长梭形病斑一致。"
+    },
+    {
+        "idx": 71,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(148).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，沿叶脉方向延伸。病斑的边缘较为清晰，与周围健康的绿色叶片形成明显对比。没有观察到霉层或枯焦的情况。"
+    },
+    {
+        "idx": 72,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(124).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现了灰褐色的长梭形病斑，部分病斑沿叶脉扩展，形成褐色坏死条纹。这些病斑的周围有淡褐色的褪绿圈，显示出明显的病害特征。"
+    },
+    {
+        "idx": 73,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(70).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，沿叶脉方向延伸。病斑边缘较为清晰，与健康叶片的绿色形成明显对比。病斑表面无明显霉层覆盖。"
+    },
+    {
+        "idx": 74,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(78).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，并且这些病斑在叶片上连成了较大的不规则形枯斑。部分叶片边缘呈现出枯焦的迹象，病斑沿叶脉扩展，形成褐色坏死条纹，周围有淡褐色的褪绿圈。"
+    },
+    {
+        "idx": 75,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(201).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，病斑表面有密集的灰黑色霉层。"
+    },
+    {
+        "idx": 76,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(224).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，这些病斑沿叶脉方向分布。病斑的边缘较为明显，呈现出淡褐色的褪绿圈。整体来看，病斑形态较为规则，没有大面积的枯焦或霉层覆盖。"
+    },
+    {
+        "idx": 77,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(231).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上有一个灰褐色的长梭形病斑，沿叶脉分布。病斑周围有淡褐色的褪绿圈，显示出坏死的迹象。"
+    },
+    {
+        "idx": 78,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(108).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现沿叶脉扩展的褐色坏死条纹，周围有淡褐色褪绿圈。这些条纹呈长条形，分布在叶片的多个位置，颜色较为均匀，显示出典型的病害特征。"
+    },
+    {
+        "idx": 79,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(46).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上有沿叶脉扩展的褐色坏死条纹，周围伴有黄色褪绿圈，这些特征与病害病害症状相符。病斑呈不规则形状，部分区域颜色较深，显示出明显的坏死迹象。"
+    },
+    {
+        "idx": 80,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(89).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，部分病斑沿叶脉扩展，呈现出褐色坏死条纹，周围有淡褐色的褪绿圈。病斑的形态不规则，部分区域有枯焦的迹象。"
+    },
+    {
+        "idx": 81,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(153).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，部分病斑已经连接成较大的不规则形枯斑。病斑区域有明显的褐色坏死条纹，并伴随淡褐色的褪绿圈。"
+    },
+    {
+        "idx": 82,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(21).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，多个病斑连接形成大型不规则形枯斑。病斑呈现沿叶脉扩展的特征，并伴有淡褐色的褪绿圈。病斑的颜色和形态与病害症状特征相符。"
+    },
+    {
+        "idx": 83,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(34).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上有沿叶脉扩展的褐色坏死条纹，周围伴有淡褐色的褪绿圈，条纹呈长条状，符合病害特征描述。"
+    },
+    {
+        "idx": 84,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(107).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上有大型不规则形的枯斑，呈现出灰褐色，并伴随有沿叶脉扩展的褐色坏死条纹。坏死区域周围有淡褐色的褪绿圈，部分区域的病斑已经开始连接。"
+    },
+    {
+        "idx": 85,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(186).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现了沿叶脉扩展的褐色坏死条纹，这些条纹的周围伴有淡褐色的褪绿圈。病斑呈现出不规则形状，并且多个病斑已经连接成较大面积的枯斑。病斑上还有一些灰黑色的霉层，显示出病害的进一步发展。整体来看，叶片的病害特征明显且严重。"
+    },
+    {
+        "idx": 86,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(211).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上有明显的灰褐色长梭形病斑，这些病斑沿叶脉方向延伸，呈现出褐色坏死条纹的特征，周围有淡褐色的褪绿圈。病斑的形态和颜色特征与沿叶脉扩展的病害相符。"
+    },
+    {
+        "idx": 87,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(58).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上有明显的灰褐色长梭形病斑，沿叶脉扩展。这些病斑的边缘呈现出淡褐色的褪绿圈。病斑形态与沿叶脉的褐色坏死条纹特征相符。"
+    },
+    {
+        "idx": 88,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(97).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，沿叶脉方向分布。病斑周围有淡褐色的褪绿圈，显示出明显的坏死特征。病斑区域较为干燥，但未见密生的霉层或严重枯焦现象。"
+    },
+    {
+        "idx": 89,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(175).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，病斑上有密生的灰黑色霉层。病斑沿叶脉扩展，周围有淡褐色的褪绿圈，呈现出明显的坏死条纹特征。"
+    },
+    {
+        "idx": 90,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(127).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，病斑边缘较为清晰，与叶片绿色部分形成明显对比。病斑的形状和颜色特征符合典型的病害表现。"
+    },
+    {
+        "idx": 91,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(195).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，病斑边缘较为清晰，与周围健康的绿色组织形成对比。没有明显的霉层或沿叶脉扩展的坏死条纹。整体病斑形态较为单一，没有形成大面积的枯焦区域。"
+    },
+    {
+        "idx": 92,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(220).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上可见灰褐色或黄褐色的长梭形病斑，部分病斑沿叶脉扩展形成褐色坏死条纹，周围有淡褐色褪绿圈。多个病斑相互连接，导致叶片出现不规则形枯斑，部分叶片边缘已枯焦。"
+    },
+    {
+        "idx": 93,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(3).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现一个灰褐色的长梭形病斑，病斑边缘呈现淡褐色，形态规则，沿叶片长度方向分布。病斑中央部分颜色较深，且没有明显的霉层覆盖。病斑周围的叶片颜色略显褪绿。"
+    },
+    {
+        "idx": 94,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(168).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，沿叶脉方向扩展。这些病斑的边缘略显模糊，与健康的绿色叶片形成明显对比。病斑区域没有明显的霉层或褪绿圈。"
+    },
+    {
+        "idx": 95,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(30).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现了沿叶脉扩展的褐色坏死条纹，周围有黄色褪绿圈。此外，叶片的一些区域呈现灰褐色的长梭形病斑，部分病斑连接成不规则形的枯斑。这些特征显示病害已在叶片上显著发展。"
+    },
+    {
+        "idx": 96,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(228).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，沿叶脉扩展，病斑周围有淡褐色的褪绿圈。这些特征与病害症状中的描述相符，显示出明显的病害形态。"
+    },
+    {
+        "idx": 97,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(196).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上有灰褐色的长梭形病斑，沿叶脉扩展。病斑边缘部分呈现黄色褪绿圈，显示出坏死的迹象。"
+    },
+    {
+        "idx": 98,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(170).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现灰褐色的长梭形病斑，部分病斑沿叶脉扩展，形成褐色坏死条纹，周围有淡褐色的褪绿圈。病斑之间有连接趋势，但未形成大型不规则形枯斑。部分叶片边缘呈现枯焦状。"
+    },
+    {
+        "idx": 99,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/大斑病/HLdbb(99).jpg",
+        "disease_id": 0,
+        "disease_name": "大斑病",
+        "label": "一张玉米大斑病的玉米叶片图像。叶片上出现了沿叶脉扩展的褐色坏死条纹，周围有淡褐色的褪绿圈。这些病斑呈长梭形，并且在叶片上分布明显。没有观察到明显的霉层或枯焦现象。"
+    },
+    {
+        "idx": 200,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4424.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 201,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4346.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 202,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG2108_4845.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 203,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4559.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 204,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4507.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 205,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4475.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 206,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG2108_4908.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 207,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_3611.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 208,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4499.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 209,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4637.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 210,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_3572.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 211,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4377.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 212,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_3365.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 213,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4618.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 214,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4448.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 215,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4418.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 216,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG2108_4814.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 217,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4423.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 218,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_3369.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 219,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_3446.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 220,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_3602.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 221,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_3564.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 222,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4548.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 223,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG2108_4848.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 224,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_3548.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 225,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4526.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 226,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4624.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 227,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_3444.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 228,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4372.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 229,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_3373.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 230,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4620.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 231,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4440.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 232,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG2108_4793.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 233,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4450.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 234,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4467.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 235,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4491.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 236,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG2108_4808.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 237,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4479.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 238,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG2108_4881.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 239,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_3357.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 240,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_3546.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 241,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4502.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 242,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_3609.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 243,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG2108_4838.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 244,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_3354.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 245,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4568.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 246,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG2107_0181.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 247,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4392.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 248,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4356.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 249,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_3557.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 250,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_3589.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 251,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG2108_4882.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 252,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4623.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 253,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4420.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 254,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_3568.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 255,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG2108_4872.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 256,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG2107_0193.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 257,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_3616.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 258,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG2108_4868.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 259,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_3391.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 260,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG2108_4874.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 261,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_3583.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 262,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4642.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 263,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4433.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 264,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4380.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 265,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_3367.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 266,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG2108_4885.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 267,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_3437.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 268,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4453.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 269,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG2108_4835.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 270,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4628.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 271,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG2108_4827.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 272,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4451.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 273,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_3375.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 274,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG2107_0223.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 275,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_3585.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 276,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_3388.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 277,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4538.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 278,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_3421.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 279,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG2108_4800.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 280,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4441.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 281,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4464.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 282,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4550.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 283,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG2108_4865.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 284,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG2107_0200.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 285,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4427.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 286,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG2108_4836.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 287,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4487.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 288,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4452.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 289,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG2108_4831.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 290,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_3456.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 291,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4437.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 292,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4357.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 293,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_3461.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 294,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4621.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 295,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4557.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 296,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4395.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 297,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG2108_4894.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 298,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG1905_4532.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 299,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/健康/IMG2108_4855.JPG",
+        "disease_id": 1,
+        "disease_name": "健康",
+        "label": "一张健康的玉米叶片图像。"
+    },
+    {
+        "idx": 400,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (125).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着多个淡黄色小斑点，这些斑点呈圆形，且颜色较为均匀。斑点之间的叶片呈健康的绿色，未见明显的暗色晕圈或其他病害特征。"
+    },
+    {
+        "idx": 401,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (13).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上出现了多个淡黄色的小斑点，分布较为均匀。此外，还有一些黄褐色的突起，呈现堆圆形或卵圆形的形态。这些特征与病害症状相符。"
+    },
+    {
+        "idx": 402,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (444).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上出现了淡黄色的小斑点，并且在叶片的部分区域可以看到黄褐色的突起，呈现出堆圆形和卵圆形的形态。这些特征与夏孢堆的描述相符。整体来看，叶片也有一些褐色的区域，可能与病害的进展有关。"
+    },
+    {
+        "idx": 403,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (499).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着大量黄褐色的小斑点，这些斑点呈现堆圆形或卵圆形的突起，符合夏孢堆的特征。斑点密集分布在叶片表面，颜色为黄褐色。"
+    },
+    {
+        "idx": 404,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (364).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片表面布满了淡黄色的小斑点，这些斑点呈现出不规则的分布。斑点之间偶尔可见到一些较大的黄褐色突起，这些突起形状多为圆形或卵圆形，可能是夏孢堆。整体上，叶片的颜色从绿色逐渐过渡到褐色，尤其是在边缘部分，显示出明显的病变迹象。"
+    },
+    {
+        "idx": 405,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (510).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片表面散布着淡黄色的小斑点，分布较为均匀。这些斑点与叶片的绿色背景形成明显对比，显示出病害的初期特征。没有明显的突起或暗色晕圈出现。"
+    },
+    {
+        "idx": 406,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (210).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上出现了大量黄褐色的小斑点，这些斑点呈现出圆形或卵圆形的突起，分布在叶片的表面。斑点之间的间距不均，部分区域斑点密集。没有观察到深褐色或黑色的冬孢子及其周围的暗色晕圈。"
+    },
+    {
+        "idx": 407,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (213).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着淡黄色的小斑点，这些斑点较为密集，覆盖在叶片的表面。斑点的颜色呈现出明显的黄色，与绿色的叶片形成对比。"
+    },
+    {
+        "idx": 408,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (45).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上出现了许多橙色的小斑点，这些斑点呈堆积状，分布在叶片的中部和边缘区域。斑点的颜色为橙色，符合黄褐色的描述，且呈现出突起的形态。这些特征与夏孢堆的描述相似，显示出典型的病变特征。叶片的整体颜色略显褪色，周围未见明显的暗色晕圈。"
+    },
+    {
+        "idx": 409,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (387).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上出现了多处小斑点，这些斑点呈淡黄色，并且分布较为均匀。部分斑点周围有轻微的暗色晕圈，整体颜色特征与病害症状相符。"
+    },
+    {
+        "idx": 410,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (448).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上出现了淡黄色的小斑点，分布不均匀，同时在叶片上部和中部区域可见一些不规则的黄褐色斑块。这些斑块边缘模糊，与健康的绿色叶片形成对比。整体病害特征表现为颜色变化和斑点的组合。"
+    },
+    {
+        "idx": 411,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (465).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上出现了淡黄色的小斑点，分布不均，部分区域斑点密集。这些斑点呈现出不规则的形状，且在叶片的不同区域都有分布。"
+    },
+    {
+        "idx": 412,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (558).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上出现了淡黄色的小斑点，这些斑点分布在叶片表面。此外，还可以观察到一些黄褐色的卵圆形突起，这些突起可能是夏孢堆。整体叶片的病害特征较为明显，颜色和形态与病害症状中的描述相符。"
+    },
+    {
+        "idx": 413,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (233).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上出现了大量黄褐色的小斑点，这些斑点呈现出堆积的突起状，符合夏孢堆的特征。此外，叶片表面还有一些淡黄色的斑点，分布不均，表明病害的多样性和复杂性。整体观察，叶片上有明显的病害迹象，表现为多种颜色的斑点和损伤。"
+    },
+    {
+        "idx": 414,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (119).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上可以看到淡黄色的小斑点，分布在叶片的各个部分。此外，叶片上还有一些黄褐色的斑点，略呈椭圆形，部分区域的边缘有暗色晕圈。这些特征表明叶片可能受到了某种病害的侵袭。"
+    },
+    {
+        "idx": 415,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (560).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片表面布满了黄褐色的小斑点，这些斑点呈现为堆积的圆形或卵圆形突起，类似于夏孢堆的特征。斑点密集分布在叶片的整个表面，使得叶片整体呈现出不均匀的黄褐色外观。"
+    },
+    {
+        "idx": 416,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (16).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上出现了大量黄褐色的小突起，呈圆形和卵圆形分布，符合夏孢堆的特征。这些突起在叶片表面形成明显的病变区域，与周围绿色的叶片形成对比。"
+    },
+    {
+        "idx": 417,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (133).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着许多淡黄色小斑点，边缘有些区域呈现出黄褐色。部分叶片边缘出现了干枯和变色的现象。整体上，叶片表面斑点较为密集，颜色和形态与病害症状中的描述相符。"
+    },
+    {
+        "idx": 418,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (424).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着多个淡黄色小斑点，这些斑点在叶片表面较为明显，呈现出不规则的形状和大小。斑点之间的间隔不均匀，部分区域斑点较为密集。整体上，叶片的绿色背景与淡黄色斑点形成鲜明对比，使得这些病害特征更加突出。"
+    },
+    {
+        "idx": 419,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (428).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片表面分布着淡黄色的小斑点，这些斑点在叶片上分布较为均匀，且数量较多。此外，还可以观察到一些较小的黄褐色突起，呈圆形或卵圆形，散布于叶片的不同区域。整体上，这些病害特征在叶片上形成了明显的视觉对比。"
+    },
+    {
+        "idx": 420,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (314).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着大量黄褐色的小斑点，这些斑点呈堆积状，形状多为圆形或卵圆形，符合夏孢堆的特征。叶片整体呈现出不均匀的黄绿色，斑点区域略微突出。"
+    },
+    {
+        "idx": 421,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (4).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上出现了许多淡黄色的小斑点，分布较为均匀。同时，可以看到一些黄褐色的突起，这些突起呈现出圆形或卵圆形的形状。整体看来，叶片表面有明显的病害特征。"
+    },
+    {
+        "idx": 422,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (484).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上出现了许多淡黄色的小斑点，并伴随有不规则的黄褐色区域，这些区域可能是突起的夏孢堆。此外，叶片表面还有一些深色的小孔和破损迹象。整体看，叶片呈现出病害侵袭的特征。"
+    },
+    {
+        "idx": 423,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (19).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上有多个黄褐色的小突起，这些突起呈堆圆形或卵圆形分布，符合夏孢堆的特征。叶片表面还可见淡黄色的小斑点，散布于叶片的不同区域。"
+    },
+    {
+        "idx": 424,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (207).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上出现了许多小的橙黄色斑点，这些斑点分布在叶片的表面。斑点呈现出轻微的突起，与典型的夏孢堆特征一致。整体来看，斑点的排列较为密集，颜色为橙黄色。"
+    },
+    {
+        "idx": 425,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (318).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着许多小斑点，这些斑点呈淡黄色，且在叶片表面较为密集。斑点周围的叶片颜色略显暗沉，与健康部分形成对比。整体上，这些斑点的形态较为规则，呈现出明显的病害特征。"
+    },
+    {
+        "idx": 426,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (64).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上散布着许多淡黄色的小斑点，这些斑点均匀分布在叶片表面，呈现出明显的病害特征。"
+    },
+    {
+        "idx": 427,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (326).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着大量的黄褐色小斑点，这些斑点呈圆形或卵圆形，略微隆起，类似于夏孢堆的特征。这些斑点在叶片的绿色背景上显得十分明显。"
+    },
+    {
+        "idx": 428,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (183).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着多个小而圆形的黄褐色突起，这些突起与叶片表面形成明显的对比，呈现出夏孢堆的特征。"
+    },
+    {
+        "idx": 429,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (46).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着大量橙色的小斑点，这些斑点呈现出堆积状的突起，与黄褐色的夏孢堆特征相符。斑点之间的叶片颜色略显淡黄，部分区域有斑点密集的现象，整体表现出明显的病害特征。"
+    },
+    {
+        "idx": 430,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (6).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上出现了大量黄褐色的小突起，这些突起呈现堆圆形和卵圆形的形态，分布较为密集，符合夏孢堆的特征。"
+    },
+    {
+        "idx": 431,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (202).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着多个淡黄色小斑点，这些斑点呈不规则形状，且部分区域显得稍微隆起。斑点的颜色与周围的绿色形成明显对比，整体看起来较为明显。"
+    },
+    {
+        "idx": 432,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (258).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着大量淡黄色的小斑点，这些斑点密集且均匀地散布在叶片表面。斑点的颜色呈现为浅黄，符合病害初期的特征，整个叶片表面呈现出明显的病变迹象。"
+    },
+    {
+        "idx": 433,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (2).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上布满了橙黄色的小斑点，这些斑点呈现出堆积的形态，类似于夏孢堆的特征。斑点分布较为密集，并且在叶片的绿色背景上显得十分明显。"
+    },
+    {
+        "idx": 434,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (283).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着许多黄褐色的小斑点，这些斑点呈圆形或卵圆形，略微隆起，部分区域的斑点密集成堆，整体呈现出明显的病变特征。叶片边缘有部分破损，可能与病害相关。"
+    },
+    {
+        "idx": 435,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (66).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上出现了多个黄色至黄褐色的小斑点，这些斑点呈圆形或卵圆形，部分斑点中央略微隆起，形成明显的突起。这些特征与夏孢堆的描述相符。叶片上没有明显的深褐色至黑色的斑点或暗色晕圈。"
+    },
+    {
+        "idx": 436,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (378).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着大量黄褐色的小斑点，这些斑点呈圆形或卵圆形，部分区域的斑点较为密集。斑点周围的叶片组织略显褪色，呈现出不规则的淡黄色晕圈。整体来看，叶片表面存在明显的病害特征，尤其是这些突起的黄褐色斑点尤为显眼。"
+    },
+    {
+        "idx": 437,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (178).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布有多个小斑点，这些斑点呈淡黄色，形状不规则，大小不一。此外，还可以观察到一些黄褐色的突起，呈现出堆圆形或卵圆形的形态，与夏孢堆的特征相符。"
+    },
+    {
+        "idx": 438,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (420).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上散布着一些小的黄褐色斑点，呈现出轻微的突起。这些斑点的形状大多为圆形或卵圆形，分布不均匀。没有明显的深褐色或黑色的冬孢子及其周围的暗色晕圈。"
+    },
+    {
+        "idx": 439,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (288).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着大量黄褐色的小斑点，这些斑点呈现出堆积的形态，部分区域斑点密集，形成突起的夏孢堆。叶片边缘有明显的枯萎和损伤痕迹。整体病害特征与黄褐色的突起病斑相符。"
+    },
+    {
+        "idx": 440,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (167).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上布满淡黄色小斑点，并伴有一些黄褐色的突起，这些突起呈现出圆形和卵圆形的形态。整体上，这些特征与叶片表面的绿色形成鲜明对比。"
+    },
+    {
+        "idx": 441,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (141).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着许多黄色至黄褐色的小斑点，这些斑点呈现出堆积的圆形或卵圆形突起的特征，符合夏孢堆的描述。斑点密集分布，没有明显的暗色晕圈。"
+    },
+    {
+        "idx": 442,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (405).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着小而密集的黄褐色斑点，这些斑点呈圆形或卵圆形，表面略微隆起。斑点之间的叶片颜色相对正常，没有明显的暗色晕圈。整体来看，这些特征与夏孢堆的描述相符。"
+    },
+    {
+        "idx": 443,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (434).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上有许多淡黄色的小斑点，分布不均匀。这些斑点的周围没有明显的晕圈，且没有明显的突起或深褐色至黑色的孢子特征。整体病害表现为小斑点状分布。"
+    },
+    {
+        "idx": 444,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (291).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上布满淡黄色小斑点，并伴有一些黄褐色的突起。这些突起呈现出堆圆形和卵圆形的形态，分布较为密集。部分区域的叶片颜色较深，与周围的绿色叶片形成鲜明对比。"
+    },
+    {
+        "idx": 445,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (266).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上有多个淡黄色小斑点，分布不均。此外，还可以看到一些黄褐色的突起，形状呈圆形或卵圆形。这些病斑特征与病害症状中的描述相符。"
+    },
+    {
+        "idx": 446,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (457).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着多个黄褐色的突起，呈圆形和卵圆形，符合夏孢堆的特征。这些突起周围有淡黄色的斑点，部分区域的颜色较深，显示出病害的明显特征。"
+    },
+    {
+        "idx": 447,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (157).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上有多个淡黄色的小斑点，分布较为均匀。这些斑点呈现出圆形或近圆形的形态，部分区域的斑点颜色略深，接近黄褐色。斑点之间的叶片仍保持绿色，表面看起来较为光滑。"
+    },
+    {
+        "idx": 448,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (58).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上出现了许多淡黄色的小斑点，这些斑点分布在叶片表面，呈现出不规则的形状和大小。部分斑点周围有轻微的暗色晕圈，整体看起来与叶片的绿色形成鲜明对比。"
+    },
+    {
+        "idx": 449,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (433).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上有淡黄色的小斑点，分布在叶片的中央区域。这些斑点呈现出不规则的形状，部分区域的斑点密集且相互连接，形成较大的病斑区。叶片的绿色背景衬托出这些斑点的明显颜色变化。"
+    },
+    {
+        "idx": 450,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (116).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上出现了淡黄色的小斑点，分布较为均匀。此外，还可见一些黄褐色的圆形和卵圆形突起，呈现出夏孢堆的特征。这些病斑主要集中在叶片的中部和边缘区域。"
+    },
+    {
+        "idx": 451,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (466).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上有明显的淡黄色小斑点，分布在叶片的各个区域。此外，还有一些黄褐色的小突起，呈现出不规则的形状。部分区域的叶片颜色变得较为明亮，与周围的绿色形成对比。"
+    },
+    {
+        "idx": 452,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (222).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上出现了大量黄褐色的小斑点，这些斑点呈圆形和卵圆形，分布较为密集，符合夏孢堆的特征。斑点的颜色与周围叶片的绿色形成鲜明对比，显示出明显的病害症状。"
+    },
+    {
+        "idx": 453,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (27).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上有多个黄褐色的小突起，这些突起呈圆形或卵圆形，分布在叶片的表面。此外，叶片上还出现了一些淡黄色的小斑点。整体来看，病害特征表现为明显的黄褐色突起和淡黄色斑点的结合。"
+    },
+    {
+        "idx": 454,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (419).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着大量黄褐色的小斑点，这些斑点呈圆形或卵圆形，略微隆起，符合夏孢堆的特征。斑点周围的叶片颜色较深，与斑点形成对比。整体来看，叶片上病害斑点密集，分布较广。"
+    },
+    {
+        "idx": 455,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (414).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上出现了黄褐色的堆圆形突起，这些突起与夏孢堆的描述相符，表面有明显的橙色至棕色的颗粒状物质。这些特征集中在叶片的表面，呈现出明显的病害形态。"
+    },
+    {
+        "idx": 456,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (534).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片表面布满黄褐色的小突起，这些突起呈现出堆圆形和卵圆形的形态，符合夏孢堆的特征。叶片上没有明显的深褐色或黑色冬孢子及其暗色晕圈。整体来看，叶片上主要是黄褐色的病变突起。"
+    },
+    {
+        "idx": 457,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (562).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上出现了淡黄色的小斑点，这些斑点分布在叶片的表面。此外，还可以看到一些黄褐色的突起，呈现出堆圆形或卵圆形的形态。这些特征与病害症状中的描述相符。"
+    },
+    {
+        "idx": 458,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (135).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着许多淡黄色的小斑点，这些斑点呈圆形，均匀地散布在叶片表面。斑点的颜色较为一致，没有明显的暗色晕圈或突起。整体来看，叶片的病害特征以小斑点为主。"
+    },
+    {
+        "idx": 459,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (518).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着淡黄色的小斑点，同时还有一些黄褐色的突起，呈现出堆圆形和卵圆形的形态。这些特征表明叶片可能受到某种病害的影响。"
+    },
+    {
+        "idx": 460,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (441).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上有许多淡黄色小斑点，分布在叶片的绿色部分。此外，叶片边缘呈现出明显的黄褐色，显示出不规则的变色区域。没有明显的深褐色或黑色冬孢子的迹象。整体病害特征与淡黄色斑点和边缘变色相符。"
+    },
+    {
+        "idx": 461,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (123).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着多个黄褐色的小突起，呈堆积状，符合夏孢堆的特征。这些突起主要集中在叶片的一侧，形成明显的病变区域。"
+    },
+    {
+        "idx": 462,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (554).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上出现了明显的淡黄色小斑点，并伴有一些黄褐色的区域，可能是夏孢堆的表现。此外，部分叶片边缘有暗色的晕圈，这可能与深褐色至黑色的冬孢子有关。整体来看，叶片显示出多种病害特征的组合。"
+    },
+    {
+        "idx": 463,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (182).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上出现了多个黄褐色的小斑点，这些斑点呈现为堆圆形或卵圆形的突起，分布不均匀。斑点的颜色与周围叶片的绿色形成鲜明对比，部分区域的边缘略显模糊。"
+    },
+    {
+        "idx": 464,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (480).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上有许多淡黄色的小斑点，分布不均匀。这些斑点呈现出较浅的颜色，与叶片的绿色背景形成对比。没有明显的深褐色或黑色孢子的特征。"
+    },
+    {
+        "idx": 465,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (311).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着大量小的黄褐色斑点，这些斑点呈现为突起的形态，类似夏孢堆的特征，斑点周围没有明显的暗色晕圈。"
+    },
+    {
+        "idx": 466,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (265).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片表面出现了许多淡黄色的小斑点，并伴有一些黄褐色的突起。这些突起呈现出圆形或卵圆形的形态，分布不均匀。整体来看，叶片上有明显的病害特征。"
+    },
+    {
+        "idx": 467,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (307).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着密集的黄褐色小斑点，这些斑点呈现出堆圆形和卵圆形的突起特征。斑点主要集中在叶片中部和边缘区域，整体呈现出不规则的排列。"
+    },
+    {
+        "idx": 468,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (474).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上出现了不规则分布的淡黄色小斑点，部分区域形成了较密集的黄褐色突起，这些特征与病害症状中的描述相吻合。"
+    },
+    {
+        "idx": 469,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (538).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着大量黄褐色的突起，呈现出堆圆形或卵圆形的形态。这些突起密集地覆盖在叶片表面，形成明显的夏孢堆特征。"
+    },
+    {
+        "idx": 470,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (504).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着淡黄色的小斑点，这些斑点散布在叶片表面，呈现出不规则的形态。没有明显的突起或晕圈。"
+    },
+    {
+        "idx": 471,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (226).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上出现了大量淡黄色的小斑点，这些斑点分布密集，且在叶片表面形成了较为明显的病害特征。这些斑点呈现出不规则的形状，部分区域的斑点似乎有轻微的突起，整体颜色与周围的绿色叶片形成鲜明对比。"
+    },
+    {
+        "idx": 472,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (346).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上出现了许多淡黄色的小斑点，分布较为均匀。这些斑点呈现出圆形或卵圆形，表面略微隆起，颜色为黄褐色，符合夏孢堆的特征。整体上，叶片的病害特征与描述中的淡黄色小斑点相符。"
+    },
+    {
+        "idx": 473,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (463).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上出现了淡黄色小斑点，并伴有黄褐色的突起，呈圆形或卵圆形分布。这些斑点和突起在叶片上形成了一片不规则的病斑区域，显示出明显的病害特征。"
+    },
+    {
+        "idx": 474,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (557).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着大量黄褐色的突起，呈堆圆形和卵圆形，符合夏孢堆的特征。这些突起密集地覆盖在叶片的表面，与绿色背景形成鲜明对比。"
+    },
+    {
+        "idx": 475,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (219).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着许多小而密集的橙黄色斑点，这些斑点呈现为突起的夏孢堆状，形状多为圆形或卵圆形。"
+    },
+    {
+        "idx": 476,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (206).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着多个黄褐色的小斑点，这些斑点呈现出堆圆形和卵圆形的突起状，符合夏孢堆的形态特征。"
+    },
+    {
+        "idx": 477,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (100).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上可以看到淡黄色的小斑点，部分斑点中心呈现出稍深的颜色，斑点周围有轻微的晕圈。这些特征与病害的初期症状相符，显示出感染的迹象。"
+    },
+    {
+        "idx": 478,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (22).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着大量密集的黄褐色小突起，这些突起呈现出堆圆形和卵圆形的形态，符合夏孢堆的特征。整个叶片表面覆盖着这些突起，形成明显的病害特征。"
+    },
+    {
+        "idx": 479,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (460).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上有许多淡黄色的小斑点，分布在叶片的中部和边缘区域。此外，叶片表面还可见黄褐色的突起，呈圆形和卵圆形状，分布不均。部分区域有深褐色至黑色的斑点，周围伴有暗色晕圈。这些特征显示叶片受到了多种病害的影响。"
+    },
+    {
+        "idx": 480,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (40).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片表面出现了大量橙色的小突起，这些突起呈圆形或卵圆形，分布较为密集，与黄褐色的夏孢堆的描述相符。叶片周围没有明显的暗色晕圈。"
+    },
+    {
+        "idx": 481,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (529).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着大量淡黄色小斑点，这些斑点呈现出不规则的形状，均匀地散布在叶片表面。斑点的颜色较为浅淡，与绿色的叶片形成鲜明对比。没有观察到明显的突起或暗色晕圈。"
+    },
+    {
+        "idx": 482,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (188).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上出现了许多黄褐色的小斑点，这些斑点呈现出堆圆形和卵圆形的突起特征。斑点分布较为密集，且均匀地覆盖在叶片表面。叶片边缘部分的颜色较深，与斑点形成明显对比。"
+    },
+    {
+        "idx": 483,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (1).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片表面布满黄褐色的小斑点，呈现出堆积状的突起，符合夏孢堆的特征。这些斑点均匀分布在叶片上，颜色为黄褐色，与周围的绿色形成明显对比。"
+    },
+    {
+        "idx": 484,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (546).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着大量淡黄色的小斑点，这些斑点密集且均匀地覆盖在叶片表面。叶片的绿色部分伴随着斑点的出现，显得颜色不均。没有明显的暗色晕圈或深褐色至黑色的特征。整体看来，叶片病害特征主要表现为淡黄色的小斑点。"
+    },
+    {
+        "idx": 485,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (218).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上密布着黄褐色的小突起，呈现出堆圆形和卵圆形的形态。这些突起均匀分布在叶片表面，与周围健康的绿色叶片形成鲜明对比。"
+    },
+    {
+        "idx": 486,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (313).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着大量黄褐色的小斑点，这些斑点呈现出堆积状，形状多为圆形或卵圆形，符合夏孢堆的特征。这些突起的斑点均匀地散布在叶片表面，与叶片绿色部分形成明显对比。没有观察到深褐色或黑色的冬孢子及其周围的暗色晕圈。"
+    },
+    {
+        "idx": 487,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (189).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着大量黄褐色的小斑点，这些斑点呈圆形或卵圆形，略微突起，符合夏孢堆的描述。斑点周围没有明显的暗色晕圈。整体来看，叶片的病害特征主要表现为这些黄褐色的突起斑点。"
+    },
+    {
+        "idx": 488,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (270).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上出现了许多小的黄褐色突起，这些突起呈现出圆形或卵圆形的形态，分布在叶片表面，符合夏孢堆的特征。"
+    },
+    {
+        "idx": 489,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (535).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上布满了黄褐色的突起，这些突起呈圆形和卵圆形，分布密集，符合夏孢堆的特征。背景叶片呈绿色，突起部分显得尤为明显。"
+    },
+    {
+        "idx": 490,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (248).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着多个黄褐色的小斑点，这些斑点呈现为圆形或卵圆形的突起，表面略显粗糙。斑点的颜色较为均匀，且在叶片的不同位置均有出现。整体来看，这些斑点与叶片绿色的背景形成鲜明对比。"
+    },
+    {
+        "idx": 491,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (506).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上出现了大量淡黄色小斑点，分布较为均匀。这些斑点与叶片的绿色形成对比，明显可见。没有观察到其他颜色的突起或晕圈。"
+    },
+    {
+        "idx": 492,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (36).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着大量小而密集的橙黄色突起，这些突起呈堆积状，形状多为圆形或卵圆形。叶片整体呈现出不均匀的橙黄色斑点，部分区域的突起较为明显，表面略微隆起。"
+    },
+    {
+        "idx": 493,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (267).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着大量淡黄色小斑点，斑点呈不规则形状，部分斑点的中心颜色略深，接近黄褐色。这些斑点散布在叶片表面，并且大小不一，形成了一种斑驳的外观。叶片整体呈现出病害侵染的迹象，表面有多个不同程度的病斑。"
+    },
+    {
+        "idx": 494,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (379).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着多个淡黄色的小斑点，并伴有一些黄褐色的圆形突起。这些突起的形态和颜色与夏孢堆的特征相符，表面较为明显，分布不均。"
+    },
+    {
+        "idx": 495,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (550).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片表面布满了黄褐色的突起，这些突起呈圆形和卵圆形，分布较为密集。同时，叶片上还可以看到一些淡黄色的小斑点，这些斑点在叶片上形成明显的对比。"
+    },
+    {
+        "idx": 496,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (524).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上出现了黄褐色的突起，呈现出堆圆形和卵圆形的夏孢堆特征。这些突起分布在叶片的表面，颜色与周围的叶片部分形成明显对比。"
+    },
+    {
+        "idx": 497,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (520).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上有许多淡黄色的小斑点，分布不均匀。此外，还可以观察到一些黄褐色的突起，与夏孢堆的描述相符。这些特征表明叶片可能受到病害影响。"
+    },
+    {
+        "idx": 498,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (301).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上出现了多个淡黄色小斑点，这些斑点分布不均，呈现出散落的状态。斑点的颜色与病害症状中的描述一致，表明叶片可能受到某种病害的影响。"
+    },
+    {
+        "idx": 499,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/南方锈病/HLnfxb (269).jpg",
+        "disease_id": 2,
+        "disease_name": "南方锈病",
+        "label": "一张玉米南方锈病的玉米叶片图像。叶片上分布着多个淡黄色的小斑点，这些斑点呈现出不规则的形状。此外，还可以观察到一些黄褐色的突起，呈圆形或卵圆形，散布在叶片表面。"
+    },
+    {
+        "idx": 600,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078268.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部和中部出现粉红色的霉层，病粒显得无光泽且不饱满。苞叶被菌丝贯穿，黏结在一起并贴附于果穗上。"
+    },
+    {
+        "idx": 601,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077108.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部和中部显现出明显的黑灰色霉层，部分果粒失去光泽且不饱满。苞叶被密集的菌丝贯穿，紧贴在果穗上，显示出明显的病害特征。"
+    },
+    {
+        "idx": 602,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077161.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部和中部呈现出明显的黑灰色霉层，病粒显得无光泽且不饱满。苞叶被密集的菌丝贯穿，紧密黏结在一起并贴附于果穗上，显示出严重的病害特征。"
+    },
+    {
+        "idx": 603,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077086.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部和中部出现了明显的黑灰色霉层，果粒看起来无光泽且不饱满。苞叶被密集的菌丝贯穿，黏结在一起并贴附于果穗上。"
+    },
+    {
+        "idx": 604,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078341.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部呈现出暗褐色的霉层，伴随有无光泽、不饱满的病粒。苞叶被密集的菌丝贯穿，紧贴于果穗上，显示出明显的病害特征。"
+    },
+    {
+        "idx": 605,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078308.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部和中部出现明显的粉红色霉层，苞叶上有密集的菌丝贯穿，并黏结在一起贴附于果穗上。果粒看起来无光泽且不饱满。"
+    },
+    {
+        "idx": 606,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078245.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部呈现出暗褐色的霉层，病粒显得无光泽且不饱满。苞叶被密集的菌丝贯穿，并黏结在一起，紧贴于果穗上。"
+    },
+    {
+        "idx": 607,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078234.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部和中部呈现出粉红色的霉层，病粒表现出无光泽且不饱满的特征。苞叶被密集的菌丝贯穿，黏结在一起并贴附于果穗上。"
+    },
+    {
+        "idx": 608,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078267.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部呈现出明显的暗褐色霉层，苞叶被密集的菌丝贯穿并紧贴于果穗上，部分果粒显得无光泽且不饱满。这些特征表明果穗受到了病害的侵袭，尤其是在顶部区域，霉层的颜色和形态尤为明显。"
+    },
+    {
+        "idx": 609,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078414.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部出现暗褐色霉层，苞叶被密集的菌丝贯穿，黏结在一起并贴于果穗上。病粒显得无光泽且不饱满。"
+    },
+    {
+        "idx": 610,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078223.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部呈现出黑灰色的霉层，苞叶似乎被密集的菌丝贯穿，并黏结在一起贴附于果穗上。病粒显得无光泽且不饱满，整体呈现出明显的病害特征。"
+    },
+    {
+        "idx": 611,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078431.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部明显变色，呈现出暗褐色，并伴有霉层覆盖。果粒无光泽且不饱满，部分苞叶被菌丝贯穿，黏结在一起并贴附在果穗上。"
+    },
+    {
+        "idx": 612,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077135.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部变色，呈现粉红色和暗褐色的霉层，部分果粒看起来无光泽且不饱满。此外，苞叶上有密集的菌丝贯穿，黏结在一起并贴附于果穗上。"
+    },
+    {
+        "idx": 613,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077122.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部和中部出现明显的粉红色霉层，部分果粒呈现无光泽且不饱满的状态。苞叶上有菌丝贯穿并黏结在一起，紧贴于果穗上。"
+    },
+    {
+        "idx": 614,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078457.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部和中部覆盖着黑灰色的霉层，显示出明显的变色。病粒显得无光泽且不饱满。此外，苞叶被密集的菌丝贯穿，黏结在一起并贴附于果穗上，呈现出明显的病害特征。"
+    },
+    {
+        "idx": 615,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077058.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部呈现出明显的暗褐色霉层，部分区域还伴有黑灰色的霉斑，显示出明显的变色现象。果粒显得干瘪且无光泽，明显不饱满。苞叶上可见密集的菌丝，部分苞叶黏结在一起并紧贴于果穗表面。"
+    },
+    {
+        "idx": 616,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077110.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部出现明显的变色，呈现出粉红色的霉层。部分果粒无光泽且不饱满。苞叶似乎被菌丝贯穿，部分黏结在一起并紧贴于果穗上。"
+    },
+    {
+        "idx": 617,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077076.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部和中部出现了粉红色和黑灰色的霉层，苞叶被密集的菌丝贯穿并黏结在一起，紧贴于果穗上。"
+    },
+    {
+        "idx": 618,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077139.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部和中部呈现出明显的暗褐色霉层，颗粒无光泽且不饱满。苞叶被密集的菌丝贯穿，并紧贴在果穗上。整体表现出严重的病害症状。"
+    },
+    {
+        "idx": 619,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078217.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部出现黑灰色霉层，病粒无光泽且不饱满，苞叶被密集的菌丝贯穿，并黏结在一起贴附于果穗上。"
+    },
+    {
+        "idx": 620,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077134.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部和中部出现了粉红色的霉层，苞叶被密集的菌丝贯穿，黏结在一起并贴于果穗上，病粒看起来无光泽且不饱满。"
+    },
+    {
+        "idx": 621,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077130.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部呈现出暗褐色的霉层，表面的果粒无光泽且不饱满。苞叶部分被菌丝贯穿，显得黏结在一起，紧贴于果穗上。"
+    },
+    {
+        "idx": 622,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078231.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部出现明显的黑灰色霉层，苞叶被密集的菌丝贯穿，并黏结在一起贴附于果穗上。病粒显得无光泽且不饱满。"
+    },
+    {
+        "idx": 623,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077120.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部和中部出现了明显的黑灰色霉层，苞叶被密集的菌丝贯穿并黏结在一起，紧贴于果穗上。病粒看起来无光泽且不饱满。"
+    },
+    {
+        "idx": 624,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077100.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部出现暗褐色的霉层，苞叶被密集的菌丝贯穿并贴附于果穗上。"
+    },
+    {
+        "idx": 625,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077144.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部呈现出黑灰色的霉层，苞叶被密集的菌丝贯穿并黏结在一起，紧贴于果穗上。"
+    },
+    {
+        "idx": 626,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078336.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部出现明显的暗褐色霉层，果粒无光泽且不饱满。苞叶被密集的菌丝贯穿，黏结在一起并贴附于果穗上。"
+    },
+    {
+        "idx": 627,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078271.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部和中部出现了明显的黑灰色霉层，果粒看起来无光泽且不饱满。苞叶被密集的菌丝贯穿，黏结在一起并贴于果穗上。"
+    },
+    {
+        "idx": 628,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077073.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部出现黑灰色的霉层，苞叶被密集的菌丝贯穿并黏结在一起，贴附于果穗上。"
+    },
+    {
+        "idx": 629,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078320.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部和中部出现了明显的黑灰色霉层，果粒看起来无光泽且不饱满。苞叶被密集的菌丝贯穿，黏结在一起并紧贴于果穗上。"
+    },
+    {
+        "idx": 630,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077127.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部出现了黑灰色的霉层，部分果粒无光泽且不饱满。苞叶被密集的菌丝贯穿，黏结在一起并贴附于果穗上。"
+    },
+    {
+        "idx": 631,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077119.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部呈现出明显的暗褐色霉层，果粒无光泽且不饱满。苞叶被密集的菌丝贯穿，黏结在一起并贴附于果穗上。"
+    },
+    {
+        "idx": 632,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077101.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部和中部呈现出明显的暗褐色霉层，果粒显得无光泽且不饱满。此外，苞叶被密集的菌丝贯穿，紧贴于果穗上，显示出明显的病害特征。"
+    },
+    {
+        "idx": 633,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078328.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部出现明显的霉层，呈现粉红色和暗褐色的混合色调。果粒看起来无光泽且不饱满，周围的苞叶被菌丝贯穿，紧密黏结在一起并贴附在果穗上。"
+    },
+    {
+        "idx": 634,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078339.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部和中部呈现出暗褐色的霉层，病粒显得无光泽且不饱满。苞叶被密集的菌丝贯穿，紧贴于果穗上。"
+    },
+    {
+        "idx": 635,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078213.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部和中部呈现出暗褐色的霉层，病粒显得无光泽且不饱满。同时，苞叶被密集的菌丝贯穿，黏结在一起并贴附于果穗上，显示出明显的病害特征。"
+    },
+    {
+        "idx": 636,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077180.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部变色，呈现出黑灰色的霉层，病粒显得无光泽且不饱满。苞叶上可以看到密集的菌丝贯穿，苞叶黏结在一起并贴附于果穗上。"
+    },
+    {
+        "idx": 637,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078239.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部出现明显的变色，呈现出粉红色的霉层。果粒看上去无光泽且不饱满。苞叶被密集的菌丝贯穿，并黏结在一起贴于果穗上。"
+    },
+    {
+        "idx": 638,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077054.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部呈现出黑灰色的霉层，显示出明显的变色现象。病粒表现为无光泽且不饱满，苞叶被密集的菌丝贯穿，黏结在一起并贴附在果穗上。"
+    },
+    {
+        "idx": 639,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078466.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部出现了黑灰色的霉层，果粒显得无光泽且不饱满。此外，苞叶被密集的菌丝贯穿，并黏结在一起，紧贴于果穗上。"
+    },
+    {
+        "idx": 640,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077063.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部呈现出明显的黑灰色霉层，部分果粒无光泽且不饱满。苞叶被密集的菌丝贯穿，黏结在一起并贴附于果穗上，显示出明显的病害特征。"
+    },
+    {
+        "idx": 641,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077094.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部和中部出现黑灰色霉层，苞叶被密集的菌丝贯穿并贴于果穗上，果粒显得无光泽且不饱满。"
+    },
+    {
+        "idx": 642,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077142.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部和中部出现明显的变色，呈现出黑灰色的霉层。苞叶被密集的菌丝贯穿，并黏结在一起贴附于果穗上，病粒显得无光泽且不饱满。"
+    },
+    {
+        "idx": 643,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078449.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部和中部出现了黑灰色的霉层，苞叶上有密集的菌丝贯穿，并黏结在一起贴于果穗上。"
+    },
+    {
+        "idx": 644,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078326.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部和中部显现出黑灰色的霉层，果粒无光泽且不饱满。苞叶被密集的菌丝贯穿，黏结在一起并紧贴于果穗上。"
+    },
+    {
+        "idx": 645,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077129.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部呈现黑灰色的霉层，部分果粒失去光泽且不饱满。苞叶被密集的菌丝贯穿，黏结在一起并贴附于果穗上。"
+    },
+    {
+        "idx": 646,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078381.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部和中部覆盖着黑灰色的霉层，病粒表现出无光泽且不饱满的状态。苞叶被密集的菌丝贯穿，并黏结在一起贴附于果穗上。"
+    },
+    {
+        "idx": 647,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078451.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部呈现黑灰色霉层，果粒不饱满且无光泽，苞叶被密集的菌丝贯穿，紧贴于果穗上。"
+    },
+    {
+        "idx": 648,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078406.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部出现黑灰色的霉层，苞叶被密集的菌丝贯穿，并黏结在一起贴于果穗上。"
+    },
+    {
+        "idx": 649,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077186.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部和中部区域呈现出明显的黑灰色霉层，果粒显得无光泽且不饱满。此外，苞叶被密集的菌丝贯穿，黏结在一起并紧贴于果穗上。整体病害特征明显，符合霉菌侵染的典型表现。"
+    },
+    {
+        "idx": 650,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077158.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部和中部呈现出明显的暗褐色霉层，果粒显得无光泽且不饱满。此外，苞叶被密集的菌丝贯穿，黏结在一起并紧贴于果穗上。"
+    },
+    {
+        "idx": 651,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078382.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部和中部呈现出明显的黑灰色霉层，苞叶被密集的菌丝贯穿并贴附在果穗上，病粒表现为无光泽且不饱满。"
+    },
+    {
+        "idx": 652,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078461.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部和中部出现黑灰色的霉层，部分病粒无光泽且不饱满。苞叶被密集的菌丝贯穿，黏结在一起并贴于果穗上。"
+    },
+    {
+        "idx": 653,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077187.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部和中部出现黑灰色的霉层，部分粒呈现不饱满且无光泽的状态。苞叶被密集的菌丝贯穿，黏结在一起并贴附在果穗上。"
+    },
+    {
+        "idx": 654,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078342.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部和中部出现暗褐色的霉层，病粒无光泽且不饱满。苞叶被密集的菌丝贯穿，黏结在一起并贴于果穗上。"
+    },
+    {
+        "idx": 655,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078413.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部呈现出明显的黑灰色霉层，病粒显得无光泽且不饱满。苞叶被密集的菌丝贯穿，黏结在一起并紧贴于果穗上，显示出明显的病害特征。"
+    },
+    {
+        "idx": 656,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078425.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部和中部呈现出黑灰色的霉层，病粒明显无光泽且不饱满。苞叶被密集的菌丝贯穿，并黏结在一起贴附于果穗上。"
+    },
+    {
+        "idx": 657,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078240.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部和中部区域呈现出明显的黑灰色霉层，果粒显得无光泽且不饱满。同时，苞叶被密集的菌丝贯穿，紧密贴附在果穗上，显示出明显的病害特征。"
+    },
+    {
+        "idx": 658,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077064.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部变色，呈现出黑灰色的霉层，病粒无光泽且不饱满。苞叶被密集的菌丝贯穿，黏结在一起并贴附于果穗上。"
+    },
+    {
+        "idx": 659,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077181.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部出现黑灰色的霉层，部分果粒无光泽且不饱满。苞叶被密集的菌丝贯穿，黏结在一起并贴附于果穗上，显示出明显的病害特征。"
+    },
+    {
+        "idx": 660,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078251.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部和中部出现明显的变色，呈现粉红色霉层。部分果粒无光泽且不饱满，显示出病害的迹象。此外，苞叶被菌丝贯穿，黏结在一起并贴附于果穗上。整体症状表明果穗受到了严重的病害侵袭。"
+    },
+    {
+        "idx": 661,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077096.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部和中部出现了粉红色的霉层，果粒看起来无光泽且不饱满。此外，苞叶被密集的菌丝贯穿，部分黏结在一起并贴附于果穗上。"
+    },
+    {
+        "idx": 662,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078280.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部和中部出现了暗褐色的霉层，果粒无光泽且不饱满。苞叶被密集的菌丝贯穿，黏结在一起并贴附于果穗上。"
+    },
+    {
+        "idx": 663,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077075.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部呈现黑灰色霉层，部分果粒无光泽且不饱满。苞叶被菌丝贯穿，黏结在一起并贴附在果穗上。"
+    },
+    {
+        "idx": 664,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078440.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部和中部呈现出暗褐色的霉层，表面覆盖着密集的菌丝，苞叶被这些菌丝贯穿并黏结在一起，紧贴于果穗上。果粒显得无光泽且不饱满。"
+    },
+    {
+        "idx": 665,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077062.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部呈现出明显的黑灰色霉层，苞叶被密集的菌丝贯穿，并黏结在一起贴附于果穗上。病粒表现为无光泽且不饱满，显示出明显的病害特征。"
+    },
+    {
+        "idx": 666,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077098.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部和中部出现明显变色，呈现出暗褐色的霉层。病粒显得无光泽且不饱满。苞叶被密集的菌丝贯穿，黏结在一起并紧贴于果穗上。"
+    },
+    {
+        "idx": 667,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077167.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部和中部出现了暗褐色的霉层，苞叶被密集的菌丝贯穿，并黏结在一起贴于果穗上。病粒显得无光泽且不饱满。"
+    },
+    {
+        "idx": 668,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077078.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部出现黑灰色的霉层，苞叶部分被密集的菌丝贯穿，黏结在一起并贴于果穗上。"
+    },
+    {
+        "idx": 669,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077109.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部出现了明显的变色，并覆盖有暗褐色的霉层。果粒看起来无光泽且不饱满，同时苞叶被密集的菌丝贯穿，黏结在一起并贴附于果穗上。"
+    },
+    {
+        "idx": 670,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077092.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部呈现出明显的暗褐色霉层，果粒显得无光泽且不饱满。苞叶被密集的菌丝贯穿，紧贴在果穗上，显示出病害的明显特征。"
+    },
+    {
+        "idx": 671,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078403.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部和中部区域出现了明显的暗褐色霉层，病粒看起来无光泽且不饱满。苞叶被密集的菌丝贯穿，黏结在一起并贴附于果穗上。这些特征表明果穗受到了病害的侵袭。"
+    },
+    {
+        "idx": 672,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077182.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部呈现出明显的黑灰色霉层，苞叶被密集的菌丝贯穿，部分黏结在一起并贴于果穗上。病粒显得无光泽且不饱满。"
+    },
+    {
+        "idx": 673,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078424.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部呈现暗褐色的霉层，病粒无光泽且不饱满。苞叶被密集的菌丝贯穿，黏结在一起并贴附于果穗上。"
+    },
+    {
+        "idx": 674,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078410.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部和中部出现了黑灰色的霉层，部分果粒无光泽且不饱满，苞叶被密集的菌丝贯穿，黏结在一起并贴附于果穗上。"
+    },
+    {
+        "idx": 675,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077106.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部出现明显的黑灰色霉层，果粒无光泽且不饱满。苞叶被密集的菌丝贯穿，并紧贴于果穗上，显示出明显的病害特征。"
+    },
+    {
+        "idx": 676,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077171.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部和中部出现了明显的黑灰色霉层，部分果粒无光泽且不饱满。苞叶被密集的菌丝贯穿，黏结在一起并贴附于果穗上。"
+    },
+    {
+        "idx": 677,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078416.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部和中部出现了暗褐色的霉层，病粒显得无光泽且不饱满。苞叶被密集的菌丝贯穿，黏结在一起并贴附于果穗上。"
+    },
+    {
+        "idx": 678,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078471.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部变色，呈现黑灰色霉层，部分果粒无光泽且不饱满。苞叶被密集的菌丝贯穿，黏结在一起并贴于果穗上。"
+    },
+    {
+        "idx": 679,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078314.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部和中部出现明显的暗褐色霉层，病粒看起来无光泽且不饱满。苞叶被密集的菌丝贯穿，并黏结在一起，紧贴于果穗上。"
+    },
+    {
+        "idx": 680,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077065.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部呈现黑灰色霉层，苞叶被密集的菌丝贯穿并贴于果穗上，病粒显得无光泽且不饱满。"
+    },
+    {
+        "idx": 681,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078415.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部和中部呈现出暗褐色的霉层，且病粒显得无光泽，不饱满。苞叶被密集的菌丝贯穿，黏结在一起并贴附于果穗上。"
+    },
+    {
+        "idx": 682,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078282.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部和中部呈现出黑灰色的霉层，果粒明显无光泽且不饱满。苞叶被密集的菌丝贯穿，并黏结在一起贴附在果穗上。"
+    },
+    {
+        "idx": 683,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078307.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部和中部出现了黑灰色的霉层，苞叶被密集的菌丝贯穿，并黏结在一起贴于果穗上。"
+    },
+    {
+        "idx": 684,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077188.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部和中部出现黑灰色霉层，部分病粒无光泽且不饱满。苞叶被菌丝贯穿，显得黏结在一起并贴附在果穗上。"
+    },
+    {
+        "idx": 685,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078227.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部呈现出明显的黑灰色霉层，苞叶被密集的菌丝贯穿并黏结在一起，紧贴于果穗上。病粒表现出无光泽且不饱满的特征，与健康果穗相比明显异常。"
+    },
+    {
+        "idx": 686,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078426.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部呈现出暗褐色的霉层，且果粒显得无光泽，不饱满。苞叶似乎被密集的菌丝贯穿，部分黏结在一起并贴附于果穗上。"
+    },
+    {
+        "idx": 687,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077123.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部和中部呈现粉红色霉层，果粒无光泽且不饱满，苞叶被密集的菌丝贯穿，黏结在一起并贴于果穗上。"
+    },
+    {
+        "idx": 688,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078452.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部和中部出现暗褐色霉层，病粒无光泽且不饱满。苞叶被密集的菌丝贯穿，黏结在一起并贴于果穗上。"
+    },
+    {
+        "idx": 689,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078272.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部覆盖着明显的粉红色霉层，显示出变色的症状。病粒看起来无光泽且不饱满，呈现出一定的干瘪状态。同时，果穗的苞叶似乎被一些菌丝贯穿，部分黏结在一起，并紧贴于果穗上。整体看来，果穗的病害特征与病害症状中的描述有较高的一致性。"
+    },
+    {
+        "idx": 690,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078285.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部出现粉红色霉层，病粒无光泽且不饱满，苞叶被密集的菌丝贯穿，黏结在一起并贴于果穗上。"
+    },
+    {
+        "idx": 691,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077170.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部出现黑灰色霉层，部分果粒无光泽且不饱满，苞叶被密集的菌丝贯穿，黏结在一起并贴于果穗上。"
+    },
+    {
+        "idx": 692,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078453.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部和中部有明显的变色，呈现出黑灰色的霉层。病粒无光泽且不饱满，苞叶上有密集的菌丝贯穿，部分黏结在一起并贴附于果穗上。"
+    },
+    {
+        "idx": 693,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078265.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部和中部呈现出明显的粉红色霉层，部分果粒无光泽且不饱满。苞叶被白色的菌丝贯穿，黏结在一起并贴附于果穗上。整体病害特征较为明显。"
+    },
+    {
+        "idx": 694,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077115.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗的顶部呈现出黑灰色和暗褐色的霉层，部分区域还带有粉红色的霉斑。病粒看起来无光泽且不饱满。苞叶被密集的菌丝贯穿，黏结在一起并贴附于果穗上。整体表现出明显的病害特征。"
+    },
+    {
+        "idx": 695,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078405.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部和中部出现了明显的黑灰色霉层，苞叶被密集的菌丝贯穿，并黏结在一起贴附于果穗上。此外，病粒表现出无光泽且不饱满的特征。"
+    },
+    {
+        "idx": 696,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077085.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部和中部出现明显的霉层，呈现出粉红色和蓝绿色的颜色。果粒看起来无光泽且不饱满，苞叶被密集的菌丝贯穿，并黏结在一起贴于果穗上。"
+    },
+    {
+        "idx": 697,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077089.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部出现明显的粉红色霉层，且病粒看起来无光泽，不饱满。此外，苞叶的部分区域被菌丝贯穿，并紧密地黏结在一起，贴附于果穗上。"
+    },
+    {
+        "idx": 698,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19077114.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部和中部呈现出明显的黑灰色霉层，病粒无光泽且不饱满。苞叶被密集的菌丝贯穿，黏结在一起，并紧贴于果穗上。"
+    },
+    {
+        "idx": 699,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/穗腐病/IMG_19078469.JPG",
+        "disease_id": 3,
+        "disease_name": "穗腐病",
+        "label": "一张玉米穗腐病的玉米果穗图像。果穗顶部出现黑灰色的霉层，部分果粒无光泽且不饱满。此外，苞叶被密集的菌丝贯穿，黏结在一起并贴于果穗上。"
+    },
+    {
+        "idx": 800,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_2200.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上有黄褐色的坏死小斑点，边缘颜色较深，呈现出椭圆形的形态。这些斑点分布不均，部分区域的颜色较浅，整体呈现出典型的病害特征。"
+    },
+    {
+        "idx": 801,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_2090.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上有多个黄褐色的坏死小斑点，分布不均。较大的病斑呈现出中部灰褐色，边缘颜色较浅，形状接近椭圆形。整体来看，叶片表面有明显的病害特征。"
+    },
+    {
+        "idx": 802,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLxbb (490).jpg",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了黄褐色的病斑，边缘呈现褐色，并且有一些小的黄褐色坏死斑点。病斑的形状大多为椭圆形，部分病斑中部颜色较深，边缘较浅。"
+    },
+    {
+        "idx": 803,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLxbb (538).jpg",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上有黄褐色的坏死小斑点，分布不均匀。这些斑点呈椭圆形，边缘颜色较浅，与周围健康的绿色叶片形成对比。部分斑点的边缘带有轻微的褐色。"
+    },
+    {
+        "idx": 804,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_1467.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了黄褐色的病斑，这些病斑呈现不规则形状，边缘颜色较浅。部分病斑中部略显灰褐色，呈现出椭圆形的特征。整体病斑分布较为分散，且边缘不明显。"
+    },
+    {
+        "idx": 805,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_9772.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了明显的黄褐色病斑，这些病斑边缘呈现褐色或紫褐色，形状不规则。病斑的中部颜色较浅，呈现灰褐色，且部分区域有细小的黄褐色坏死斑点。这些特征表明叶片受到了病害的侵袭，叶片整体仍保持绿色，但受损区域明显。"
+    },
+    {
+        "idx": 806,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLxbb (360).jpg",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上有多个黄褐色的坏死小斑点，边缘呈现出较深的褐色。病斑形状不规则，分布在叶片的中央和边缘区域。整体上，叶片表面显现出多处病斑，部分区域颜色较浅。"
+    },
+    {
+        "idx": 807,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_2069.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现黄褐色的病斑，部分边缘呈现褐色。病斑的形状不规则，且有些地方的中部颜色较浅，呈现出灰褐色的特征。叶片上还可以看到一些小的坏死斑点。整体病斑的分布较为分散，没有明显的轮纹特征。"
+    },
+    {
+        "idx": 808,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLxbb (671).jpg",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现大量黄褐色坏死小斑点，这些斑点分布不均，并且部分斑点边缘呈现浅褐色。斑点形状多为椭圆形，且在叶片上呈现出明显的病害特征。"
+    },
+    {
+        "idx": 809,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_0858.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上有多个黄褐色的小斑点，部分斑点的边缘呈现出较深的褐色。这些斑点分布在叶片的中部和边缘区域，形状不规则，整体呈现出坏死的特征。没有明显的轮纹或大面积枯死现象。"
+    },
+    {
+        "idx": 810,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_1370.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了明显的黄褐色病斑，这些病斑的边缘呈现出褐色，形状多为椭圆形或纺锤形。病斑分布不规则，部分病斑中部颜色较浅，呈现出灰褐色的特征。"
+    },
+    {
+        "idx": 811,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_2112.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了多个黄褐色的病斑，这些病斑呈椭圆形，中部颜色较浅，边缘稍深。病斑的边缘没有明显的轮纹，整体形态较为规则。"
+    },
+    {
+        "idx": 812,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_9860.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了多个小斑点，这些斑点呈黄褐色，分布在叶片的不同位置。每个斑点的边缘颜色较深，与周围的绿色叶片形成对比。斑点的形状较为不规则，整体呈现坏死的特征。"
+    },
+    {
+        "idx": 813,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLDSC_4498.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现长条形黄褐色病斑，边缘颜色较浅，与叶片的绿色形成明显对比。病斑呈现出不规则的形状，部分区域有轻微的坏死迹象。"
+    },
+    {
+        "idx": 814,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_0652.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上分布着大量黄褐色的小斑点，边缘颜色较深，与周围的绿色形成明显对比。这些斑点呈现出不规则的形状，分布均匀，部分区域的斑点密集。整体上，叶片的健康状况受到影响，但未见明显的黄化或枯死现象。"
+    },
+    {
+        "idx": 815,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLxbb (420).jpg",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了多个黄褐色的坏死小斑点，这些斑点分布在叶片的中央和边缘处，形状不规则，边缘颜色稍浅。整体病斑呈现出明显的黄褐色，与健康的绿色叶片形成鲜明对比。"
+    },
+    {
+        "idx": 816,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_0518.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上有多个黄褐色的小斑点，边缘较深，呈现出坏死的特征。在叶片中部，可以看到一个较大的灰褐色病斑，边缘颜色较浅，形状接近椭圆形。此外，叶片上没有明显的轮纹或变黄枯死的现象。"
+    },
+    {
+        "idx": 817,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_0506.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了多个黄褐色的小斑点，这些斑点呈现出坏死的特征，分布在叶片的表面。斑点的大小不一，边缘较为清晰，与健康的绿色叶片形成明显对比。这些小斑点的颜色与黄褐色坏死小斑点的描述相符。"
+    },
+    {
+        "idx": 818,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_0617.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上分布着黄褐色的小斑点，边缘呈褐色。这些斑点较小而分散，且叶片整体呈现出轻微的黄绿色变色。叶片边缘有轻微的褐色变色迹象，但没有明显的枯死现象。"
+    },
+    {
+        "idx": 819,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLxbb (193).jpg",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上分布着黄褐色的坏死小斑点，部分斑点的边缘呈现较深的褐色。这些斑点沿着叶脉排列，整体病斑形态不规则，且叶片部分区域有轻微的变黄现象。"
+    },
+    {
+        "idx": 820,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_2134.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了长条状的黄褐色病斑，边缘颜色较浅，呈现出椭圆形或纺锤形的形态。这些病斑分布在叶片的中部，并且有些区域的颜色更深，呈现出明显的坏死特征。"
+    },
+    {
+        "idx": 821,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLxbb (184).jpg",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上分布着多个黄褐色的小斑点，边缘呈现褐色。这些斑点形状不规则，部分区域有坏死迹象。整体叶片仍保持绿色，未见明显枯死现象。"
+    },
+    {
+        "idx": 822,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_2063.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上有黄褐色的坏死小斑点，分布零散。此外，叶片中部存在灰褐色病斑，呈细长形状，与周围绿色部分对比明显。整体来看，病斑边缘颜色较浅。"
+    },
+    {
+        "idx": 823,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLxbb (367).jpg",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上有多个黄褐色的小斑点，边缘颜色较深，呈现出坏死的特征。这些斑点分布在叶片的不同位置，形态较为圆形，大小不一。叶片整体仍保持绿色，没有明显的黄化或枯死现象。"
+    },
+    {
+        "idx": 824,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLDSC_4312.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了中部灰褐色的病斑，边缘颜色较浅，呈椭圆形。这些病斑与周围健康绿色的叶片形成鲜明对比，显示出明显的病害特征。"
+    },
+    {
+        "idx": 825,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_9805.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上有多个黄褐色的坏死小斑点，部分斑点呈椭圆形且边缘颜色较浅。这些斑点分布在叶片的中央和边缘，病斑的形态和颜色特征较为一致。"
+    },
+    {
+        "idx": 826,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLxbb (506).jpg",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上分布着多个黄褐色的小斑点，这些斑点呈现出坏死的特征。斑点边缘颜色较深，接近褐色，与叶片的绿色形成鲜明对比。斑点的形状大多为不规则的小圆形或椭圆形，整片叶子由于这些斑点的存在显得不太健康。"
+    },
+    {
+        "idx": 827,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_2262.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现多个黄褐色的病斑，这些病斑的边缘呈现褐色，形状多为椭圆形或不规则形状。部分病斑中部颜色较浅，呈现出灰褐色的特征。病斑的分布较为均匀，未见明显的轮纹或坏死点。"
+    },
+    {
+        "idx": 828,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLxbb (469).jpg",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上有多个黄褐色的小斑点，这些斑点呈现出坏死的特征。斑点的边缘较为模糊，没有明显的颜色变化，整体分布较为零散。叶片的其他部分保持绿色，未见明显的黄化或枯死现象。"
+    },
+    {
+        "idx": 829,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLxbb (123).jpg",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上有多个黄褐色的小斑点，边缘呈现褐色，这些病斑分布在叶片的各个部分。斑点的形状不规则且大小不一，整体呈现坏死的特征。病斑中部颜色较深，周围颜色略浅。"
+    },
+    {
+        "idx": 830,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_0699.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上分布着多个黄褐色的小斑点，边缘呈现坏死特征。这些斑点散布于叶片表面，颜色较深，形状不规则，且没有明显的轮纹。整体上，叶片呈现出多处细小的坏死斑点，部分区域颜色略浅。"
+    },
+    {
+        "idx": 831,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLDSC_4472.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上有一个长椭圆形的病斑，中部呈灰褐色，边缘颜色较浅，呈现出明显的纺锤形特征。此外，叶片上还散布着一些小的黄褐色坏死斑点。"
+    },
+    {
+        "idx": 832,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLxbb (69).jpg",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了大量黄褐色坏死小斑点，分布在叶片的中部和边缘区域。这些斑点呈现出不规则的形状，且边缘颜色较深，与健康的绿色部分形成明显对比。整体上，叶片的颜色略显暗淡，部分区域有枯黄迹象。"
+    },
+    {
+        "idx": 833,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLxbb (98).jpg",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了黄褐色的坏死小斑点，分布不均匀，且在一些地方伴有边缘褐色的病斑。这些病斑形状不规则，部分区域的颜色较深。此外，叶片上还有一些中部灰褐色的病斑，呈椭圆形，边缘颜色较浅。整体上，叶片表面有明显的病害痕迹。"
+    },
+    {
+        "idx": 834,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLDSC_4376.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现长条形的黄褐色病斑，边缘略带褐色。这些斑点沿叶脉方向延伸，形状细长，呈现出明显的坏死特征。"
+    },
+    {
+        "idx": 835,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLxbb (470).jpg",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了多个黄褐色的病斑，这些病斑呈椭圆形，边缘颜色较浅。部分病斑中部呈现灰褐色，且形状不规则。叶片整体健康状况较差，病斑分布不均。"
+    },
+    {
+        "idx": 836,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_1434.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了多个黄褐色的小斑点，这些斑点边缘呈现出较深的褐色。病斑分布在叶片的不同位置，形状不规则，部分斑点边缘较为清晰。整体病斑特征与黄褐色坏死小斑点相符。"
+    },
+    {
+        "idx": 837,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_1356.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了黄褐色的病斑，边缘呈现褐色，形状不规则。病斑中部颜色较深，边缘较浅，部分病斑呈现椭圆形。叶片上还可见一些小的黄褐色坏死斑点。整体上，病斑分布不均匀，且没有明显的轮纹特征。"
+    },
+    {
+        "idx": 838,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_2312.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上有多个黄褐色的小斑点，边缘呈褐色。斑点分布较为均匀，形态较小且呈圆形，部分斑点中心颜色稍浅，呈现坏死的迹象。整体叶片仍保持绿色，没有明显的枯死现象。"
+    },
+    {
+        "idx": 839,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_9774.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了多个黄褐色的小斑点，分布在叶片的各个部分。这些斑点呈现出坏死的特征，与周围健康的绿色叶片形成鲜明对比。斑点的形状较为不规则，没有明显的轮纹或边缘颜色变化。"
+    },
+    {
+        "idx": 840,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_0671.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上分布着多个黄褐色的小斑点，边缘颜色较深，呈现出坏死的特征。叶片的边缘部分也有黄褐色的病斑，部分区域呈现出褐色或紫褐色的边缘。整体上，病斑形态不规则，且有些病斑的边缘较浅。"
+    },
+    {
+        "idx": 841,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_0609.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上分布着黄褐色的小斑点，这些斑点呈现坏死特征，部分斑点的边缘略深，接近褐色。斑点大小不一，散布在叶片的整个表面，使叶片看起来有些斑驳。没有明显的轮纹或其他形状特征。"
+    },
+    {
+        "idx": 842,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_0782.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上有多个黄褐色的小斑点，边缘呈褐色。这些斑点均匀分布在叶片表面，形状为圆形或椭圆形。"
+    },
+    {
+        "idx": 843,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_0716.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上分布着许多黄褐色的小斑点，这些斑点呈现坏死特征。斑点的边缘较为模糊，与健康的绿色叶片部分形成明显对比。整体来看，这些斑点均匀分布于叶片表面，未见明显的轮纹或大面积变色。"
+    },
+    {
+        "idx": 844,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_0756.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上有多个小的黄褐色坏死斑点，分布不均匀。这些斑点的边缘颜色较深，呈现出明显的对比。斑点形状多为小而圆，且无明显的轮纹特征。整体叶片颜色正常，没有大面积的黄化或枯死现象。"
+    },
+    {
+        "idx": 845,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLxbb (191).jpg",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了多个黄褐色的小斑点，边缘呈褐色。这些斑点分布在叶片的中央和边缘区域，形状较为不规则，并且没有明显的轮纹特征。整体叶片仍保持绿色，没有大面积枯黄的现象。"
+    },
+    {
+        "idx": 846,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_0581.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了多个黄褐色的小斑点，边缘呈深色。这些斑点分布不均匀，部分区域的斑点较为密集。叶片整体颜色正常，没有明显的变黄或枯死现象。"
+    },
+    {
+        "idx": 847,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_2151.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了黄褐色的小斑点，边缘颜色较深，呈不规则形状。这些斑点分布在叶片的表面，部分斑点呈现出灰褐色的中心区域，与周围的绿色叶片形成鲜明对比。"
+    },
+    {
+        "idx": 848,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLxbb (518).jpg",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了不规则的黄褐色病斑，这些病斑的边缘呈现出较深的褐色。病斑的形状多为椭圆形，并且在一些病斑上可以观察到较浅的轮廓。叶片整体呈现出健康绿色，但病斑的分布较为密集，尤其是在叶片的中部和边缘区域。"
+    },
+    {
+        "idx": 849,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_0530.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了多个黄褐色的小斑点，边缘呈现较深的褐色。中部有一个较大的灰褐色病斑，边缘颜色较浅，呈椭圆形。此外，叶片上没有明显的轮纹或大面积枯黄区域。"
+    },
+    {
+        "idx": 850,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_0519.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了多个黄褐色的小斑点，这些斑点呈现坏死特征，分布在叶片的各个部分。斑点的形状不规则，边缘颜色稍深。叶片整体保持绿色，没有明显的变黄或枯死现象。"
+    },
+    {
+        "idx": 851,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLxbb (481).jpg",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上分布着多个黄褐色的小斑点，边缘呈现出褐色。斑点形状多为椭圆形，部分区域的边缘颜色较浅。整体上，这些斑点在叶片上分布不均匀，显示出明显的病害特征。"
+    },
+    {
+        "idx": 852,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_2169.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了一个中部为灰褐色的病斑，边缘颜色较浅，呈椭圆形。病斑的边缘没有明显的轮纹或其他特征。整体颜色和形状与病害症状中描述的特征部分匹配。"
+    },
+    {
+        "idx": 853,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLxbb (335).jpg",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上可以看到多个小的黄褐色坏死斑点，这些斑点的边缘呈现出褐色或紫褐色的颜色。病斑呈现出不规则的形状，分布在叶片的各个部分。整体上，叶片仍保持绿色，未出现大面积的变黄或枯死现象。"
+    },
+    {
+        "idx": 854,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_0689.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上有多个黄褐色的小斑点，分布较为均匀。这些斑点呈现坏死特征，边缘颜色稍深，与健康的绿色叶片形成明显对比。整体来看，病斑形态较小且分散。"
+    },
+    {
+        "idx": 855,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLxbb (547).jpg",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了多个黄褐色的坏死小斑点，分布在叶片的不同位置。这些斑点的边缘颜色较深，与健康的绿色叶片形成鲜明对比。斑点呈现为小而不规则的形状，整体特征与部分病害症状相符。"
+    },
+    {
+        "idx": 856,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_2269.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了多个黄褐色的病斑，这些病斑的边缘呈现出较深的褐色。病斑的形状多为不规则形状，有些病斑呈现椭圆形，分布在叶片的中部。除此之外，叶片上还有一些小的黄褐色坏死斑点，散布在叶片的表面。这些病斑和坏死斑点的颜色和形态与提供的症状描述部分吻合。"
+    },
+    {
+        "idx": 857,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_0833.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了黄褐色的坏死小斑点，这些斑点较小且分布不均。同时，叶片中部有一些较大的黄褐色病斑，边缘略深，呈不规则形状。这些特征显示出明显的病害迹象。"
+    },
+    {
+        "idx": 858,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLDSC_4501.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现黄色病斑，边缘呈现黄褐色。这些病斑沿叶脉分布，形状较长且不规则，边缘较浅，与周围健康组织有明显色差。"
+    },
+    {
+        "idx": 859,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLDSC_4349.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了黄褐色的长条形病斑，这些病斑的边缘呈现出较浅的颜色，整体形状接近椭圆形或纺锤形。病斑的分布不规则，部分小斑点呈现坏死迹象。"
+    },
+    {
+        "idx": 860,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLxbb (164).jpg",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了多个黄褐色的小斑点，这些斑点呈现出坏死的特征。每个斑点的边缘略微深色，与周围健康的绿色叶片形成鲜明对比。斑点大小不一，分布在叶片的表面，没有明显的轮纹或其他复杂的形状变化。整体来看，叶片仍保持绿色，未见大面积的枯黄或枯死现象。"
+    },
+    {
+        "idx": 861,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLxbb (199).jpg",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了黄褐色的小斑点，部分斑点呈现出边缘颜色较深的特征。这些斑点分布不均，且叶片表面有明显的变色迹象，整体呈现出病害侵染的特征。"
+    },
+    {
+        "idx": 862,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_0804.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了多个黄褐色的坏死小斑点，这些斑点散布在叶片表面。此外，还可以观察到一些中部呈灰褐色或黄色的病斑，边缘颜色较浅，形状不规则。这些病斑的特征与病害症状中的描述部分吻合。"
+    },
+    {
+        "idx": 863,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_0869.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现多个小斑点，这些斑点呈黄褐色，边缘颜色较深，符合黄褐色坏死小斑点的描述。斑点分布在叶片的各个部位，形态较为规则。没有明显的轮纹或变黄枯死的现象。"
+    },
+    {
+        "idx": 864,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_2321.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了中部灰褐色的病斑，边缘颜色较浅，呈现出椭圆形的形态。这些病斑与叶片的绿色形成鲜明对比，显示出明显的病害特征。"
+    },
+    {
+        "idx": 865,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_2317.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上有一些黄褐色的坏死小斑点，分布在叶片表面。病斑呈不规则形状，颜色较浅，与周围的健康组织形成明显对比。病斑的边缘没有明显的颜色变化或轮纹特征。"
+    },
+    {
+        "idx": 866,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLxbb (147).jpg",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上有多个黄褐色的小斑点，边缘呈现褐色。这些斑点分布在叶片的中部和边缘，形态不规则。整体叶片仍保持绿色，没有明显的枯黄迹象。"
+    },
+    {
+        "idx": 867,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLxbb (37).jpg",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了多个黄褐色的小斑点，这些斑点呈坏死状。斑点的边缘颜色较深，与周围健康的绿色叶片形成明显对比。病斑整体分布不均匀，形状多为小而不规则的圆形或椭圆形。"
+    },
+    {
+        "idx": 868,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLDSC_4430.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了黄褐色的病斑，这些病斑的边缘呈现出褐色。病斑分布不均匀，形状不规则，部分区域的颜色较深。病斑之间的叶片仍保持绿色，没有明显的枯死迹象。"
+    },
+    {
+        "idx": 869,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_9828.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上有黄褐色的小斑点，部分斑点边缘呈现褐色。叶片整体呈现出一些黄色变色的区域，显示出早期的坏死迹象。这些特征与黄褐色、边缘褐色的小斑点相符，表明叶片已受到病害影响。"
+    },
+    {
+        "idx": 870,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLxbb (657).jpg",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了多个黄褐色的小斑点，边缘呈现出褐色，分布不规则。此外，叶片中部有明显的黄褐色变色区域，且边缘颜色较浅，形状接近椭圆。整体病斑特征与黄褐色坏死小斑点相符。"
+    },
+    {
+        "idx": 871,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLxbb (39).jpg",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上分布着中部灰褐色的病斑，边缘颜色较浅，呈现出椭圆形或纺锤形的形态。这些病斑在叶片上成片出现，整体呈现出不规则的分布。"
+    },
+    {
+        "idx": 872,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_1486.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现一个中部灰褐色的椭圆形病斑，边缘颜色较浅。"
+    },
+    {
+        "idx": 873,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLxbb (642).jpg",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上有多个黄褐色的小斑点，边缘呈现出较深的褐色。斑点分布在叶片的各个部位，形态较为圆形且较小，符合坏死小斑点的特征。"
+    },
+    {
+        "idx": 874,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLxbb (230).jpg",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上分布着多个黄褐色的小斑点，这些斑点呈椭圆形，边缘较浅，部分斑点呈现出坏死的特征。"
+    },
+    {
+        "idx": 875,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLxbb (318).jpg",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现多处黄褐色坏死小斑点，斑点呈圆形且分布不均匀。斑点的颜色较为均一，未见明显的边缘变色或轮纹。整体叶片仍保持绿色，无大面积变黄或枯死现象。"
+    },
+    {
+        "idx": 876,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_9747.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现黄褐色的坏死小斑点，分布不均匀，同时有较大面积的黄褐色病斑，边缘呈褐色。病斑中部颜色较深，与周围健康的绿色叶片形成明显对比。"
+    },
+    {
+        "idx": 877,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_1397.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了黄褐色的小斑点，边缘呈现较深的颜色。这些斑点分布不均，形状不规则，部分斑点中部颜色较浅，呈现坏死特征。整体上，叶片仍保持绿色，没有明显的黄化或枯死现象。"
+    },
+    {
+        "idx": 878,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_0603.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了明显的灰褐色病斑，这些病斑大多呈不规则形状，边缘较浅，并且分布在叶片的中部和边缘。此外，叶片表面还有许多黄褐色的小斑点，斑点较为分散，整体呈现出一种斑驳的病害特征。病斑的颜色和形态与病害症状中的描述有部分一致，尤其是灰褐色和黄褐色的小斑点特征较为明显。"
+    },
+    {
+        "idx": 879,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_0658.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上有黄褐色的病斑，边缘呈褐色，分布在叶片的中部和边缘。病斑呈椭圆形，大小不一，部分病斑上有细微的轮纹特征。整体叶片呈现出多处小斑点，颜色较深，显示出明显的病害迹象。"
+    },
+    {
+        "idx": 880,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLDSC_4464.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上有明显的黄褐色病斑，边缘呈褐色，形状为椭圆形。病斑中部颜色较浅，呈现出灰褐色的特征。病斑的形态与纺锤形相似，并且在叶片上分布不均。"
+    },
+    {
+        "idx": 881,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_9745.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了多个黄褐色坏死小斑点，这些斑点分布不规则。部分斑点呈椭圆形，边缘颜色较浅，且有些斑点的边缘呈现褐色。整体观察，叶片的病害特征与多种症状相符，显示出明显的病变迹象。"
+    },
+    {
+        "idx": 882,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_2131.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上有灰褐色的病斑，形状呈椭圆形或纺锤形，边缘颜色较浅。这些特征与中部灰褐色或黄色病斑相符，病斑的形状和颜色变化明显。"
+    },
+    {
+        "idx": 883,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLxbb (73).jpg",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现多个黄褐色的小斑点，每个斑点的边缘呈现出较深的褐色。这些斑点分布不均，形状多为椭圆形，部分斑点中部颜色较浅。整体上，叶片呈现出明显的病变特征。"
+    },
+    {
+        "idx": 884,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_9787.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了多个黄褐色的小斑点，这些斑点的边缘颜色较深，呈现出坏死的特征。叶片整体呈现出部分变黄的现象，但尚未完全枯死。病斑的形态不规则，集中在叶片中部和边缘。"
+    },
+    {
+        "idx": 885,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLxbb (81).jpg",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了黄褐色的病斑，这些病斑呈椭圆形或纺锤形，边缘颜色较浅。此外，病斑中部颜色较深，部分区域有坏死的小斑点。整体病斑分布不规则，且边缘有轻微的褐色晕圈。"
+    },
+    {
+        "idx": 886,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_9766.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上有多个长条形的黄褐色病斑，这些病斑的边缘颜色较浅，呈椭圆形，符合中部灰褐色或黄色病斑的特征。病斑较为分散，且没有明显的轮纹特征。整体叶片仍保持绿色，没有大面积变黄或枯死的现象。"
+    },
+    {
+        "idx": 887,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_0531.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了多个黄褐色的小斑点，分布不均。每个斑点的边缘颜色较深，呈现出褐色的特征。这些斑点形态不规则，整体表现为坏死的症状。"
+    },
+    {
+        "idx": 888,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_0565.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上有多个黄褐色的小斑点，边缘呈褐色。这些斑点分布在叶片的不同位置，形状不规则，部分斑点颜色较深。整体来看，叶片上没有明显的轮纹或大面积变黄枯死的现象。"
+    },
+    {
+        "idx": 889,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLxbb (544).jpg",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了黄褐色的小斑点，周围有轻微的坏死迹象。病斑呈现出不规则的形状，部分区域颜色较为深沉，边缘稍浅。这些特征与黄褐色坏死小斑点的描述相符，且叶片整体呈现出一定程度的枯黄迹象。"
+    },
+    {
+        "idx": 890,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLxbb (21).jpg",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上有多个黄褐色坏死小斑点，这些斑点分布在叶片的整个表面。斑点呈椭圆形，边缘颜色稍浅，且没有明显的轮纹。整体来看，病斑的形态和颜色特征较为均匀。"
+    },
+    {
+        "idx": 891,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_9878.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了多个黄褐色的小斑点，边缘呈现较深的褐色。这些斑点分布不均匀，整体形态较小，符合坏死小斑点的特征。"
+    },
+    {
+        "idx": 892,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_0758.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上有多个黄色的小斑点，边缘呈现黄褐色，斑点的形状不规则，且分布在叶片的不同位置。这些斑点的颜色和形态与黄褐色坏死小斑点的特征相符。"
+    },
+    {
+        "idx": 893,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLxbb (373).jpg",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了多个黄褐色的病斑，这些病斑呈长条状，边缘颜色略深，带有褐色。病斑的形状为椭圆形，分布不规则，部分区域的叶片颜色变浅。"
+    },
+    {
+        "idx": 894,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLDSC_4353.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了黄褐色的病斑，这些病斑的边缘呈现出较深的褐色。病斑呈长条形，分布不规则，部分病斑中部颜色较浅，边缘颜色较深，形状接近椭圆。整体上，病斑的颜色和形态特征与黄褐色坏死小斑点相吻合。"
+    },
+    {
+        "idx": 895,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_9897.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了多个黄褐色的小斑点，分布在叶片的表面。这些斑点呈现出坏死的特征，与周围健康的绿色叶片形成明显对比。斑点的形状不规则，大小不一。"
+    },
+    {
+        "idx": 896,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_2072.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了多个黄褐色的小斑点，边缘呈现褐色。这些斑点分布不均匀，部分斑点呈现出坏死的迹象，且形状多为不规则。叶片整体颜色较为健康，但这些斑点显得尤为突出。"
+    },
+    {
+        "idx": 897,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_0759.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了多个黄褐色的小斑点，这些斑点呈现坏死的特征。斑点的边缘较为清晰，与周围的绿色叶片形成对比。整体上，叶片的健康状况受到影响，但没有大面积的枯黄现象。"
+    },
+    {
+        "idx": 898,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/IMG1808_2108.JPG",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了多个黄褐色的小斑点，有些斑点的边缘呈现出褐色。中部有一个较大的灰褐色病斑，形状接近椭圆形，边缘颜色较浅。整个叶片表面散布着坏死的小斑点，呈现出明显的病害特征。"
+    },
+    {
+        "idx": 899,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/小斑病/HLxbb (78).jpg",
+        "disease_id": 4,
+        "disease_name": "小斑病",
+        "label": "一张玉米小斑病的玉米叶片图像。叶片上出现了多个黄褐色的坏死小斑点，散布在叶片的表面。这些斑点的边缘呈褐色，部分区域颜色较深，整体分布不规则。"
+    },
+    {
+        "idx": 1000,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (22).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上有散生的黄褐色疱斑，呈现出圆形或长圆形的形态。这些疱斑分布在叶片的各个部分，表面略有突起，符合夏孢子堆的特征。"
+    },
+    {
+        "idx": 1001,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0534.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上分布着黄色的小斑点，周围有明显的黄色晕圈。这些斑点呈现出散生的特点，整体形态与淡黄白色小斑的描述相符。"
+    },
+    {
+        "idx": 1002,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (35).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上分布着散生的黄褐色至红褐色的疱斑，这些斑点呈圆形或长圆形，类似夏孢子堆的特征。斑点间隔分布在叶片表面，部分区域的颜色较深。"
+    },
+    {
+        "idx": 1003,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0488.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上出现了淡黄白色的小斑点，四周有明显的黄色晕圈，斑点分布较为均匀，覆盖了叶片的多个区域。这些特征与典型的病害症状一致，显示出叶片受到感染的明显迹象。"
+    },
+    {
+        "idx": 1004,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0636.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上出现了多个淡黄白色的小斑点，这些斑点周围有明显的黄色晕圈。斑点散布在叶片上，整体呈现出不规则的分布。"
+    },
+    {
+        "idx": 1005,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0661.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上散布着多个黄褐色的小斑点，这些斑点呈圆形，表面稍有突起，分布较为均匀。斑点周围没有明显的晕圈，整体叶片仍保持绿色，没有大面积枯黄现象。"
+    },
+    {
+        "idx": 1006,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0495.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上分布着淡黄白色的小斑点，每个斑点周围都有明显的黄色晕圈。这些斑点均匀散布在叶片表面，整体症状表现为典型的病斑特征。"
+    },
+    {
+        "idx": 1007,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (69).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上出现散生的黄褐色疱斑，呈圆形或长圆形，分布在叶片的多个部位。这些疱斑与周围的绿色叶片形成明显对比，显示出夏孢子堆的特征。"
+    },
+    {
+        "idx": 1008,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0613.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上分布着多个小斑点，这些斑点呈现黄褐色，四周带有轻微的黄色晕圈。斑点散生在叶片表面，整体形态较为圆形。"
+    },
+    {
+        "idx": 1009,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (15).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上有散生的黄褐色疱斑，这些疱斑呈现圆形或长圆形，分布在叶片表面，符合夏孢子堆的特征。"
+    },
+    {
+        "idx": 1010,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0555.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上可以看到淡黄白色的小斑点，每个斑点周围有明显的黄色晕圈。这些斑点在叶片上分布不均，呈现出一种典型的病害特征。"
+    },
+    {
+        "idx": 1011,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (71).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上散布着大量黄褐色至红褐色的突起疱斑，这些疱斑多呈圆形或长圆形，分布不均，部分聚集成堆。这些特征与夏孢子堆的描述相符，显示出明显的病害迹象。"
+    },
+    {
+        "idx": 1012,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0536.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上有散生的黄褐色小斑，部分斑点周围有淡黄色晕圈。这些斑点呈现出圆形或不规则形状，分布较为均匀。整体叶片仍保持绿色，未见大面积枯死现象。"
+    },
+    {
+        "idx": 1013,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (260).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上出现了淡黄白色的小斑点，周围有明显的黄色晕圈。此外，叶片上还散布着一些黄褐色的小疱斑，呈现出轻微的突起，形状不规则。这些特征可能是病害侵染的表现。"
+    },
+    {
+        "idx": 1014,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (38).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上有散生的黄褐色小斑点，这些斑点呈不规则形状，并且部分区域略微隆起。斑点主要集中在叶片中部和边缘，周围没有明显的晕圈，叶片整体仍保持绿色，未见枯死现象。"
+    },
+    {
+        "idx": 1015,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (138).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上出现了散生的黄褐色疱斑，这些疱斑呈现出圆形或长圆形的形态。"
+    },
+    {
+        "idx": 1016,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (175).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上散布着多个黄褐色至红褐色的突起疱斑，这些疱斑呈圆形或长圆形，分布不均匀，符合夏孢子堆的特征。"
+    },
+    {
+        "idx": 1017,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0471.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上出现了散生的黄褐色小斑点，这些斑点呈圆形，分布在叶片的各个部分。斑点周围没有明显的黄色晕圈，整体叶片仍保持绿色，没有大面积变黄或枯死的现象。"
+    },
+    {
+        "idx": 1018,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0701.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上分布着许多小的黄褐色疱斑，这些斑点呈圆形，部分聚集在一起，其他则分散在叶片表面。这些特征与夏孢子堆的描述相符。"
+    },
+    {
+        "idx": 1019,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0719.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上分布着淡黄白色的小斑，四周有明显的黄色晕圈。这些斑点散布在叶片表面，呈现出较为均匀的分布。"
+    },
+    {
+        "idx": 1020,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0478.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上散布着多个小而圆形的黄褐色疱斑，部分呈现出聚生的趋势。这些疱斑与周围的绿色叶片形成明显对比，且没有明显的晕圈或变色迹象。整体叶片仍保持绿色，未见大面积变黄或枯死的现象。"
+    },
+    {
+        "idx": 1021,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (154).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上有淡黄白色小斑，周围出现黄色晕圈，并伴有散生的黄褐色疱斑。这些疱斑呈圆形或长圆形，分布在叶片的局部区域。"
+    },
+    {
+        "idx": 1022,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (101).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上出现了散生的黄褐色疱斑，这些疱斑呈圆形或长圆形，表面略微突起，可能是夏孢子堆的特征。这些斑点集中在叶片的多个位置，颜色为黄褐色，与叶片的绿色形成鲜明对比。"
+    },
+    {
+        "idx": 1023,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0482.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上分布着黄褐色的小斑点，形状多为圆形或长圆形，部分斑点略有突起，呈现出散生的特征。这些斑点的颜色与周围绿色叶片形成明显对比，整体症状与夏孢子堆的特征相符。"
+    },
+    {
+        "idx": 1024,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (21).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上可见散生的黄褐色突起疱斑，呈圆形和长圆形，符合夏孢子堆的特征。这些疱斑分布在叶片表面，颜色为明显的黄褐色。"
+    },
+    {
+        "idx": 1025,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0480.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上有散生的黄褐色小斑点，这些斑点呈圆形，并且在叶片上分布不均。斑点周围没有明显的晕圈，整体叶片仍保持绿色，未见大面积变黄或枯死的迹象。"
+    },
+    {
+        "idx": 1026,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0685.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上分布着多个黄褐色的小斑点，四周有较浅的黄色晕圈。这些斑点呈散生状态，形状多为圆形，符合夏孢子堆的特征。此外，局部区域的叶片颜色略显暗淡，显示出病害的进一步发展。"
+    },
+    {
+        "idx": 1027,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (202).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上有散生的黄褐色疱斑，呈圆形，符合夏孢子堆的特征。这些斑点与周围的绿色叶片形成鲜明对比。"
+    },
+    {
+        "idx": 1028,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (147).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上分布着散生的黄褐色疱斑，这些疱斑呈现出圆形或长圆形的形态，符合夏孢子堆的特征。病斑的颜色为黄褐色，与周围的绿色叶片形成鲜明对比。"
+    },
+    {
+        "idx": 1029,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0628.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上分布着明显的黄褐色小斑点，这些斑点呈圆形或不规则形状，散布在叶片表面。斑点周围的叶片颜色略微变黄，形成淡淡的晕圈。病斑数量较多，且部分区域的斑点密集，显示出一定的聚集特征。整体来看，叶片的绿色背景中夹杂着这些黄褐色斑点，形成了较为显著的病害特征。"
+    },
+    {
+        "idx": 1030,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0597.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上分布着多个淡黄白色小斑点，四周伴有明显的黄色晕圈。这些斑点呈现散生的分布模式，整体症状清晰可见。"
+    },
+    {
+        "idx": 1031,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0601.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上出现了散生的小圆形黄褐色疱斑，部分斑点周围有淡黄色晕圈。这些病斑与叶片的绿色形成鲜明对比，分布较为均匀。"
+    },
+    {
+        "idx": 1032,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0501.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上散布着小的黄褐色疱斑，呈圆形，分布较为均匀。这些斑点与周围的绿色叶片形成明显对比。"
+    },
+    {
+        "idx": 1033,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0487.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上有多个小斑点，这些斑点呈淡黄色，周围有明显的黄色晕圈分布。斑点大小不一，整体散布于叶片表面。叶片的绿色部分仍然保持健康，没有出现大面积的变黄或枯死现象。"
+    },
+    {
+        "idx": 1034,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0553.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上分布着散生的小斑点，这些斑点呈黄褐色，形状多为圆形或近圆形，符合突起的疱斑特征。这样的病斑在叶片上呈现出夏孢子堆的典型特征。"
+    },
+    {
+        "idx": 1035,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (227).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上出现了散生的黄褐色疱斑，这些斑点呈现出不规则的形状，部分聚集成群。斑点的颜色与夏孢子堆的特征相符，表面略显突起。整体来看，叶片的绿色背景中夹杂着这些明显的病斑。"
+    },
+    {
+        "idx": 1036,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0690.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上分布有淡黄白色的小斑，四周伴有明显的黄色晕圈。这些斑点散布在叶片表面，形态较为规则，符合典型的小斑特征。"
+    },
+    {
+        "idx": 1037,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0546.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上有散生的小斑点，这些斑点呈现黄褐色，形状为圆形，周围没有明显的晕圈或其他颜色变化。斑点表面稍微隆起，分布均匀。叶片整体仍保持绿色，没有大面积变黄或枯死的迹象。"
+    },
+    {
+        "idx": 1038,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0530.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上有多个淡黄白色小斑，并且这些斑点周围有明显的黄色晕圈。这些斑点散布在叶片的中部和边缘区域，整体呈现出不规则的分布形态。"
+    },
+    {
+        "idx": 1039,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (25).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上有多个散生的黄褐色疱斑，这些斑点呈圆形或长圆形，分布不均。"
+    },
+    {
+        "idx": 1040,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0665.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上分布着淡黄白色的小斑，四周有明显的黄色晕圈。这些斑点呈现出散生的分布特征，叶片整体颜色仍保持绿色，没有大面积变黄或枯死的现象。"
+    },
+    {
+        "idx": 1041,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0634.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上分布着多个小斑点，这些斑点呈淡黄色，周围有明显的黄色晕圈。斑点散布在叶片的各个部分，显示出典型的病害特征。"
+    },
+    {
+        "idx": 1042,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (76).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上有散生的黄褐色疱斑，呈圆形或长圆形，分布不均，符合突起的夏孢子堆特征。病斑的颜色为黄褐色，与绿色的叶片形成明显对比。"
+    },
+    {
+        "idx": 1043,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0631.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上分布着散生的黄褐色小斑点，这些斑点呈圆形，部分斑点周围有轻微的黄色晕圈。整体来看，叶片上这些斑点呈现出夏孢子堆的特征。"
+    },
+    {
+        "idx": 1044,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0566.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上有多个散生的小斑点，这些斑点呈黄褐色，周围有淡黄色晕圈，符合淡黄白色小斑的特征。这些斑点分布在叶片的各个部分，整体叶片仍然保持绿色，没有大面积枯死或锈褐色病斑的迹象。"
+    },
+    {
+        "idx": 1045,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (142).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上散布着明显的黄褐色疱斑，这些疱斑呈圆形或长圆形，表面略微突起，分布不均匀。"
+    },
+    {
+        "idx": 1046,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (110).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上有散生的黄褐色疱斑，这些疱斑呈长圆形，周围有轻微的黄色晕圈。这些特征与夏孢子堆的描述相符。"
+    },
+    {
+        "idx": 1047,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (159).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上呈现出散生的黄褐色小斑点，形状多为圆形或长圆形。这些斑点的颜色和形态与夏孢子堆的描述相符。叶片整体呈健康绿色，没有大面积变黄或枯死的迹象。"
+    },
+    {
+        "idx": 1048,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (225).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上有多个散生的突起黄褐色疱斑，呈圆形，分布在叶片表面。还有一些淡黄白色小斑，部分斑点周围有微弱的黄色晕圈。这些特征表明叶片受到了病害的侵袭。"
+    },
+    {
+        "idx": 1049,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0483.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上散布着淡黄白色的小斑点，每个斑点周围都有明显的黄色晕圈。这些斑点分布不均，呈现出病害初期的特征。"
+    },
+    {
+        "idx": 1050,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (208).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上分布着多个散生的黄褐色至红褐色的突起疱斑，这些疱斑呈现出圆形或长圆形的形态。"
+    },
+    {
+        "idx": 1051,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0717.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上分布着许多淡黄白色的小斑，四周有明显的黄色晕圈。这些斑点均匀散布在叶片表面，呈现出典型的病害特征。"
+    },
+    {
+        "idx": 1052,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0609.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上分布有多个小斑点，这些斑点呈现淡黄色，周围有明显的黄色晕圈，斑点较为均匀地散布在叶片上。"
+    },
+    {
+        "idx": 1053,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (99).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上有多处黄褐色至红褐色的突起疱斑，这些疱斑呈圆形或长圆形，部分聚集，符合夏孢子堆的特征。"
+    },
+    {
+        "idx": 1054,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (10).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上有淡黄白色的小斑点，四周伴有明显的黄色晕圈，分布较为均匀。这些斑点的形态与典型的病害特征相符。"
+    },
+    {
+        "idx": 1055,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (148).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上散布着多个黄褐色至红褐色的疱斑，这些斑点呈圆形和长圆形，部分聚集在一起，符合夏孢子堆的特征。斑点表面略微突起，与健康的绿色叶片形成鲜明对比。"
+    },
+    {
+        "idx": 1056,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (98).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上可见散生的黄褐色疱斑，这些斑点呈现出圆形或长圆形的形态，符合夏孢子堆的特征。疱斑周围的叶片组织略显暗色，与健康组织形成对比。"
+    },
+    {
+        "idx": 1057,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (43).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上出现了散生的黄褐色疱斑，形状为圆形和长圆形，分布不均匀。这些斑点与夏孢子堆的特征相符。病斑周围没有明显的黄色晕圈，整体叶片未见大面积变黄或枯死的现象。"
+    },
+    {
+        "idx": 1058,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (197).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上有散生的黄褐色疱斑，呈圆形或长圆形，符合夏孢子堆的特征。这些疱斑在叶片表面明显分布，颜色较深，与绿色叶片形成鲜明对比。"
+    },
+    {
+        "idx": 1059,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0467.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上分布着淡黄白色的小斑点，每个斑点周围有明显的黄色晕圈。斑点散布在叶片的表面，形成不规则的图案。"
+    },
+    {
+        "idx": 1060,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (136).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上分布着多个黄褐色的疱斑，这些疱斑呈现出圆形和不规则形状，部分区域的斑点较为密集，形成聚生的现象。病斑的颜色为黄褐色，与周围绿色的叶片形成明显对比。"
+    },
+    {
+        "idx": 1061,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (114).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上有散生的黄褐色小疱斑，呈现出圆形的特点，部分区域疱斑聚集形成较明显的斑块。这些疱斑的颜色和形态与夏孢子堆的描述相符。"
+    },
+    {
+        "idx": 1062,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (4).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上出现了淡黄白色的小斑点，四周有明显的黄色晕圈。这些斑点分布在叶片的各个部分，形成了不规则的图案。"
+    },
+    {
+        "idx": 1063,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0659.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上分布着多个散生的黄褐色小斑点，这些斑点四周略带黄色晕圈，呈现出夏孢子堆的特征。斑点主要集中在叶片中部和边缘部分，整体形态较为均匀。"
+    },
+    {
+        "idx": 1064,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0721.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上分布着许多淡黄白色小斑，这些小斑四周有明显的黄色晕圈，呈现出散生的状态。"
+    },
+    {
+        "idx": 1065,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0736.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上分布着多个黄褐色的小斑点，这些斑点呈圆形，部分斑点周围有稍微深色的晕圈，显示出疱斑的特征。这些斑点散生在叶片表面，整体颜色与黄褐色相符。"
+    },
+    {
+        "idx": 1066,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0518.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上出现了多个淡黄白色的小斑点，每个斑点周围都有明显的黄色晕圈。这些斑点分布在叶片的各个部分，形成了明显的病害特征。"
+    },
+    {
+        "idx": 1067,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (241).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上有散生的黄褐色突起疱斑，呈圆形或长圆形，分布不均。这些疱斑与周围的绿色叶片形成明显对比，部分区域的疱斑聚集成堆。"
+    },
+    {
+        "idx": 1068,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0684.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上出现了众多小斑点，这些斑点呈淡黄色，周围有明显的黄色晕圈。斑点分布较为均匀，且数量较多，覆盖了叶片的大部分区域。没有明显的黑色疱斑或整片叶片变黄枯死的现象。"
+    },
+    {
+        "idx": 1069,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (139).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上出现了散生的黄褐色疱斑，这些疱斑呈现圆形或长圆形的形态，可能是夏孢子堆。此外，叶片表面有一些锈褐色的病斑分布。整体叶片仍保持绿色，没有明显的黄化或枯死现象。"
+    },
+    {
+        "idx": 1070,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (5).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上存在淡黄白色小斑，并伴有黄色晕圈。这些斑点呈现出散生的分布特征。"
+    },
+    {
+        "idx": 1071,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0557.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上散布着淡黄白色的小斑点，每个斑点周围都有明显的黄色晕圈。这些斑点均匀分布在叶片表面，形成了明显的病害特征。"
+    },
+    {
+        "idx": 1072,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0498.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上散布着黄褐色的小斑点，这些斑点呈圆形且稍微隆起，与周围的绿色叶片形成鲜明对比。斑点分布较为均匀，没有明显的聚集现象。"
+    },
+    {
+        "idx": 1073,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0466.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上分布着多个黄褐色的小斑点，这些斑点呈圆形，部分斑点周围有淡黄色的晕圈。这些特征与夏孢子堆的症状相符，斑点大小不一，且在叶片上散生。整体来看，叶片仍保持绿色，未见明显的黄化或枯死现象。"
+    },
+    {
+        "idx": 1074,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0704.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上散布着多个黄褐色的小斑点，这些斑点呈圆形且分布不均匀，部分斑点周围有淡黄色晕圈。整体特征与夏孢子堆的描述相符，显示出典型的病害症状。"
+    },
+    {
+        "idx": 1075,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (45).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上散布着黄褐色的小斑点，这些斑点呈现出突起的形态，部分聚集成圆形或长圆形，类似夏孢子堆的特征。整体叶片仍保持绿色，未见大面积变黄或枯死的迹象。"
+    },
+    {
+        "idx": 1076,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0503.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上有多个散生的黄褐色小斑点，每个斑点周围有明显的黄色晕圈。斑点呈圆形，分布不均匀，部分区域的斑点较为密集。叶片整体呈绿色，但受斑点影响的部分颜色变浅。"
+    },
+    {
+        "idx": 1077,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0707.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上有淡黄白色的小斑点，四周伴有明显的黄色晕圈。这些斑点散布在叶片表面，与病害症状中的描述相符。"
+    },
+    {
+        "idx": 1078,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (188).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上出现了散生的黄褐色疱斑，这些疱斑呈圆形和长圆形，分布不均，符合夏孢子堆的特征。此外，叶片上还可以看到一些锈褐色的小点状病斑，进一步表明叶片受到了病害的影响。整体来看，叶片表面有明显的病斑分布。"
+    },
+    {
+        "idx": 1079,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (258).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上散布着突起的黄褐色疱斑，呈现为圆形或长圆形的聚生斑点。这些疱斑与周围的绿色叶片形成明显对比，表面质地较为粗糙。"
+    },
+    {
+        "idx": 1080,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0481.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上出现了散生的小型黄褐色疱斑，形状多为圆形，边缘略带黄色晕圈。这些斑点分布在叶片的各个部分，整体呈现出斑驳的病害特征。"
+    },
+    {
+        "idx": 1081,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0611.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上出现了多个散生的黄褐色小斑点，每个斑点周围有明显的黄色晕圈。这些斑点呈圆形，分布在叶片的表面。"
+    },
+    {
+        "idx": 1082,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (160).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上有散生的锈褐色病斑，呈现出圆形或长圆形的形态。这些斑点的颜色较为深沉，与周围绿色叶片形成鲜明对比。病斑的分布不均匀，部分区域斑点较为密集。"
+    },
+    {
+        "idx": 1083,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (232).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上出现了散生的黄褐色疱斑，这些斑点呈现出圆形或长圆形的形态，符合夏孢子堆的特征。此外，叶片上还存在一些较小的淡黄色斑点，周围带有轻微的黄色晕圈。整体来看，叶片的病害特征部分符合病害症状中的描述。"
+    },
+    {
+        "idx": 1084,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0728.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上分布着黄色至黄褐色的小斑点，这些斑点呈现出圆形或长圆形的形态，部分区域的斑点聚集形成明显的疱斑。这些病斑使得叶片表面出现不规则的病变区域，整体呈现出较为散生的分布特征。"
+    },
+    {
+        "idx": 1085,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (127).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上有散生的黄褐色疱斑，呈圆形或长圆形，分布在叶片的多个区域。这些疱斑看似为夏孢子堆的特征。"
+    },
+    {
+        "idx": 1086,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0608.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上有淡黄白色的小斑点，每个斑点周围都有明显的黄色晕圈。斑点分布均匀，整体呈现出轻微的病害特征。"
+    },
+    {
+        "idx": 1087,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0572.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上有散生的小斑点，这些斑点呈黄褐色，四周有轻微的黄色晕圈。斑点分布较为均匀，形状接近圆形，整体颜色较为一致。"
+    },
+    {
+        "idx": 1088,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (24).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上散布着黄褐色的小斑点，这些斑点呈现出散生的圆形或长圆形特征，类似于夏孢子堆。斑点的颜色为黄褐色，与周围的绿色叶片形成了明显的对比。"
+    },
+    {
+        "idx": 1089,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (102).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上散布着突起的黄褐色疱斑，这些斑点呈现出圆形或长圆形的形态，部分聚集形成明显的夏孢子堆。叶片整体呈绿色，未见大面积变黄或枯死的现象。"
+    },
+    {
+        "idx": 1090,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0504.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上散布着黄色晕圈包围的淡黄白色小斑点，分布较为均匀。这些斑点的形态与颜色与病害症状中的描述相符，呈现出明显的病害特征。"
+    },
+    {
+        "idx": 1091,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (32).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上出现了散生的小斑点，这些斑点呈现出黄褐色，并且四周有淡黄色的晕圈。斑点形状多为圆形，分布不规则。整体来看，叶片的绿色部分仍然较为完整，没有大面积变黄或枯死的迹象。"
+    },
+    {
+        "idx": 1092,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (123).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上分布着散生的黄褐色疱斑，这些疱斑多为圆形或长圆形，表面略微突起，形成明显的夏孢子堆。病斑的颜色较为均匀，与周围健康的绿色叶片形成鲜明对比。"
+    },
+    {
+        "idx": 1093,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0517.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上分布着淡黄白色的小斑，周围有明显的黄色晕圈。这些斑点呈现散生的形式，大小不一，整体分布在叶片的各个部位。"
+    },
+    {
+        "idx": 1094,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (3).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上出现了淡黄白色的小斑点，四周环绕着黄色晕圈。这些斑点散布在叶片表面，呈现出不规则的分布。"
+    },
+    {
+        "idx": 1095,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/IMG2108_0693.JPG",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上分布着多个小而突起的黄褐色疱斑，这些疱斑呈圆形，散布在叶片表面。"
+    },
+    {
+        "idx": 1096,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (135).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上散布着黄褐色的突起疱斑，形状多为圆形或长圆形，呈现出聚生的特征。这些疱斑可能是夏孢子堆的表现。叶片整体呈绿色，没有明显的变黄或枯死现象。"
+    },
+    {
+        "idx": 1097,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (16).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上出现了散生的黄褐色疱斑，这些疱斑呈现圆形或长圆形，分布在叶片表面。这些特征与夏孢子堆相符，且周围有轻微的黄色晕圈。"
+    },
+    {
+        "idx": 1098,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (238).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上有散生的黄褐色疱斑，这些斑点呈圆形或长圆形，表面略微突起，符合夏孢子堆的特征。斑点周围有轻微的黄色晕圈。整体叶片的绿色部分依然保持完好，没有大面积变黄或枯死的现象。"
+    },
+    {
+        "idx": 1099,
+        "path": "/home/dell/sbr/agrirag/IDADP_Corn/tmp_data/锈病/HLxb (201).jpg",
+        "disease_id": 5,
+        "disease_name": "锈病",
+        "label": "一张玉米锈病的玉米叶片图像。叶片上出现了散生的黄褐色疱斑，这些疱斑呈圆形或长圆形，分布不均，符合夏孢子堆的特征。此外，叶片上还有一些较小的黑色斑点，形状接近椭圆，可能与冬孢子堆有关。整体叶片仍保持绿色，没有大面积变黄或枯死的现象。"
+    }
+]
